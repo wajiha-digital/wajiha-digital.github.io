@@ -49,6 +49,8 @@ h2.display { font-size: clamp(32px, 4.2vw, 52px); line-height: 1.5; }
 .hero { padding-block: clamp(32px, 5vw, 56px) clamp(72px, 8vw, 110px); overflow: hidden; }
 .hero-grid { display: grid; gap: 64px; }
 .hero h1 { font-size: clamp(31px, 4.4vw, 64px); line-height: 1.45; }
+/* الحروف اللاتينية فـ Lemonada أعرض من العربية، داكشي علاش العنوان أصغر شوية. */
+.hero h1:lang(fr), .hero h1:lang(en) { font-size: clamp(27px, 3.1vw, 46px); }
 .hero-text > p {
   max-width: 600px;
   margin-block-start: 22px;
@@ -261,6 +263,8 @@ h2.display { font-size: clamp(32px, 4.2vw, 52px); line-height: 1.5; }
 .price-card h3 { font-size: 22px; line-height: 1.5; }
 .price { color: var(--muted); font-weight: 600; }
 .price strong { color: var(--brand); font-size: clamp(44px, 4vw, 54px); line-height: 1.4; }
+/* «DH · paiement unique» طويلة: كنحطوها كاملة تحت الرقم. */
+.price:lang(fr) span { display: block; }
 .price-ask { color: var(--brand); font-size: 19px; font-weight: 600; }
 .price-card .btn { margin-block-start: auto; }
 .price-card .btn-outline { color: var(--brand); }

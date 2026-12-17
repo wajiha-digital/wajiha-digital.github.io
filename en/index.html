@@ -8,6 +8,7 @@
   <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/css/tokens.css">
   <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/home.css">
   <script src="../assets/js/config.js" defer></script>
   <script src="../assets/js/main.js" defer></script>
 </head>
@@ -29,12 +30,212 @@
   </div>
 
   <main id="main" tabindex="-1">
-    <!-- المرحلة 2 و3: الأقسام كيجيو هنا -->
-    <div class="wrap" style="padding-block: 64px 120px">
-      <h1 class="display" style="font-size: clamp(28px, 4.4vw, 64px); line-height: 1.45; color: var(--brand)">Customers find you<br>
-        on their phone<br>
-        before they find your door.</h1>
-    </div>
+
+    <!-- Hero -->
+    <section class="hero on-dark">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1 class="display">Customers find you<br>
+            on their phone<br>
+            before they find your door.</h1>
+          <p>We build a complete digital storefront for small businesses in 7 days: website, Google Maps, WhatsApp and your first posts. You see the result before you pay.</p>
+          <div class="hero-actions">
+            <a class="btn btn-accent" href="#contact">Get a free preview</a>
+            <a class="btn btn-outline" href="#services">What we do</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <span class="mark hero-mark-1" aria-hidden="true"></span>
+          <span class="mark hero-mark-2" aria-hidden="true"></span>
+          <img src="../assets/img/hero-800.webp" srcset="../assets/img/hero-400.webp 400w, ../assets/img/hero-600.webp 600w, ../assets/img/hero-800.webp 800w" sizes="(min-width: 1000px) 400px, (min-width: 560px) 480px, 92vw" width="800" height="1000" alt="A smiling shop owner behind the counter" fetchpriority="high">
+          <p class="hero-badge"><strong class="display">7 days</strong> <span>from first visit to launch</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- شكون حنا -->
+    <section class="about">
+      <div class="wrap">
+        <h2 class="sr-only">Who we are</h2>
+        <p class="about-text display">Wajiha is a small studio based in Kenitra. We use AI to give small businesses big-brand quality, at a fair price and without the hassle.</p>
+        <ul class="facts">
+          <li><strong class="display">7</strong> <span>days to go live</span></li>
+          <li><strong class="display">0</strong> <span>dirhams until you approve the preview</span></li>
+          <li><strong class="display">2</strong> <span>businesses a month, so each gets our time</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- الخدمات -->
+    <section id="services" class="services">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="display">What we do</h2>
+          <p>Everything your shop needs so customers can find you, understand you and reach you.</p>
+        </div>
+        <ul class="service-list">
+          <li>
+            <span class="mark" aria-hidden="true"></span>
+            <h3 class="display">Professional website</h3>
+            <p>A fast, mobile-first page: your photos, menu or products, opening hours and map.</p>
+          </li>
+          <li>
+            <span class="mark" aria-hidden="true"></span>
+            <h3 class="display">Google Maps</h3>
+            <p>We complete and polish your listing so people nearby find you.</p>
+          </li>
+          <li>
+            <span class="mark" aria-hidden="true"></span>
+            <h3 class="display">WhatsApp</h3>
+            <p>One button, and customers message you directly.</p>
+          </li>
+          <li>
+            <span class="mark" aria-hidden="true"></span>
+            <h3 class="display">Launch posts</h3>
+            <p>Posts in your shop’s style, plus a video so you can post on your own.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- شريط الصور -->
+    <section class="strip on-dark">
+      <span class="mark strip-mark" aria-hidden="true"></span>
+      <div class="wrap">
+        <p class="strip-line display">Café, snack bar, cooperative, corner shop: every business has a story that deserves a real storefront.</p>
+        <div class="strip-photos">
+          <img src="../assets/img/strip-front-800.webp" srcset="../assets/img/strip-front-400.webp 400w, ../assets/img/strip-front-800.webp 800w" sizes="(min-width: 760px) 30vw, 70vw" width="800" height="1067" alt="A small shop front" loading="lazy" decoding="async">
+          <img src="../assets/img/strip-phone-800.webp" srcset="../assets/img/strip-phone-400.webp 400w, ../assets/img/strip-phone-800.webp 800w" sizes="(min-width: 760px) 30vw, 70vw" width="800" height="1067" alt="A customer browsing a site on her phone" loading="lazy" decoding="async">
+          <img src="../assets/img/strip-tea-800.webp" srcset="../assets/img/strip-tea-400.webp 400w, ../assets/img/strip-tea-800.webp 800w" sizes="(min-width: 760px) 30vw, 70vw" width="800" height="1067" alt="Mint tea" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <!-- أعمالنا -->
+    <section id="work" class="work">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="display">Our work</h2>
+          <p>Three examples designed for the kinds of shops we work with, each with its own identity.</p>
+        </div>
+        <div class="work-grid">
+          <a class="work-card work-snack" href="../amtila/snack/">
+            <div class="work-photo">
+              <img src="../assets/img/work-snack-800.webp" srcset="../assets/img/work-snack-400.webp 400w, ../assets/img/work-snack-800.webp 800w" sizes="(min-width: 900px) 380px, 92vw" width="800" height="600" alt="Tacos in a takeaway box" loading="lazy" decoding="async">
+              <span class="work-tag">Designed by Wajiha</span>
+              <span class="mark" aria-hidden="true"></span>
+            </div>
+            <div class="work-body">
+              <span class="work-type">Snack bar</span>
+              <h3 lang="ar">سناك زعتر</h3>
+              <p>Photo menu and WhatsApp ordering.</p>
+              <span class="work-see">View the site <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="work-card work-cafe" href="../amtila/cafe/">
+            <div class="work-photo">
+              <img src="../assets/img/work-cafe-800.webp" srcset="../assets/img/work-cafe-400.webp 400w, ../assets/img/work-cafe-800.webp 800w" sizes="(min-width: 900px) 380px, 92vw" width="800" height="600" alt="Inside the café" loading="lazy" decoding="async">
+              <span class="work-tag">Designed by Wajiha</span>
+              <span class="mark" aria-hidden="true"></span>
+            </div>
+            <div class="work-body">
+              <span class="work-type">Café</span>
+              <h3 lang="ar">مقهى النخلة</h3>
+              <p>Menu, opening hours and table booking.</p>
+              <span class="work-see">View the site <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="work-card work-coop" href="../amtila/coop/">
+            <div class="work-photo">
+              <img src="../assets/img/work-coop-675.webp" srcset="../assets/img/work-coop-400.webp 400w, ../assets/img/work-coop-675.webp 675w" sizes="(min-width: 900px) 380px, 92vw" width="675" height="506" alt="A woman working argan nuts" loading="lazy" decoding="async">
+              <span class="work-tag">Designed by Wajiha</span>
+              <span class="mark" aria-hidden="true"></span>
+            </div>
+            <div class="work-body">
+              <span class="work-type">Cooperative</span>
+              <h3 lang="ar">تعاونية تيفاوين</h3>
+              <p>Honey, amlou and oils, shipped across Morocco.</p>
+              <span class="work-see">View the site <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- كيفاش كنخدمو -->
+    <section class="how on-dark">
+      <div class="wrap">
+        <h2 class="display">How it works</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-number display" aria-hidden="true">01</span>
+            <h3>We visit your shop</h3>
+            <p>We talk face to face about your business and how you want to look.</p>
+          </li>
+          <li>
+            <span class="step-number display" aria-hidden="true">02</span>
+            <h3>Free preview</h3>
+            <p>We build a preview of your site before you pay anything.</p>
+          </li>
+          <li>
+            <span class="step-number display" aria-hidden="true">03</span>
+            <h3>You approve, then pay</h3>
+            <p>Once you like the preview, we finish the work.</p>
+          </li>
+          <li>
+            <span class="step-number display" aria-hidden="true">04</span>
+            <h3>Live in 7 days</h3>
+            <p>Your site is live, with the domain and accounts in your name.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- الأثمنة: الأرقام كيجيو من assets/js/config.js -->
+    <section id="prices" class="prices">
+      <div class="wrap">
+        <h2 class="display">Pricing</h2>
+        <p class="prices-sub">Clear prices, paid once, and you see the preview before you pay.</p>
+        <div class="price-grid">
+          <article class="price-card">
+            <h3>Website</h3>
+            <p class="price"><strong class="display" data-price="site">900</strong> <span>MAD · one-time</span></p>
+            <p class="price-ask" hidden>The price depends on your shop, message us</p>
+            <p>A one-page site: photos, menu or products, opening hours, map, WhatsApp button.</p>
+            <a class="btn btn-outline" href="#contact">Choose this<span class="sr-only">: Website</span></a>
+          </article>
+          <article class="price-card price-card-pick on-dark">
+            <span class="mark" aria-hidden="true"></span>
+            <p class="price-pick">Our pick</p>
+            <h3>Website + Google Maps</h3>
+            <p class="price"><strong class="display" data-price="siteMaps">1200</strong> <span>MAD · one-time</span></p>
+            <p class="price-ask" hidden>The price depends on your shop, message us</p>
+            <p>Everything in “Website” + your Google Maps listing, filled in and organised.</p>
+            <a class="btn btn-accent" href="#contact">Choose this<span class="sr-only">: Website + Google Maps</span></a>
+          </article>
+          <article class="price-card">
+            <h3>Full pack</h3>
+            <p class="price"><strong class="display" data-price="full">1500</strong> <span>MAD · one-time</span></p>
+            <p class="price-ask" hidden>The price depends on your shop, message us</p>
+            <p>Everything in “Website + Google Maps” + your first posts in your shop’s style.</p>
+            <p class="price-gift"><span class="mark" aria-hidden="true"></span><span><strong>One month of free care</strong> One month only: 4 posts + a site update if needed.</span></p>
+            <a class="btn btn-outline" href="#contact">Choose this<span class="sr-only">: Full pack</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- الدعوة للتواصل -->
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <div class="contact-text">
+          <p>Domain, accounts and passwords: everything is in your name. Your shop, your storefront.</p>
+          <h2 class="display">Ready to be seen?</h2>
+        </div>
+        <a class="btn btn-cream" href="https://wa.me/212614976244?text=Hi%2C%20I%20found%20you%20through%20your%20website%20and%20I%27d%20like%20to%20see%20a%20preview%20for%20my%20shop" target="_blank" rel="noopener"><span>Message us on WhatsApp<span class="sep"> · </span><bdi class="phone" dir="ltr" data-phone>+212 6 14 97 62 44</bdi></span></a>
+      </div>
+    </section>
+
   </main>
 
   <footer class="site-footer on-dark">
