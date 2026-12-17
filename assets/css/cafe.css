@@ -1,0 +1,77 @@
+/* cafe.css: نموذج «مقهى النخلة». بحال جريدة الصباح: ورق، خطوط رقاق، وخط Amiri. */
+@font-face { font-family: "Amiri"; src: url("../fonts/amiri-arabic.woff2") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0600-06FF, U+200C-200E, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: "Amiri"; src: url("../fonts/amiri-latin.woff2") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0000-00FF, U+2000-200B, U+2010-206F; }
+@font-face { font-family: "Cormorant Garamond"; src: url("../fonts/cormorant-garamond-latin.woff2") format("woff2"); font-weight: 500; font-style: italic; font-display: swap; }
+
+:root { --paper-cafe: #F4EEE4; --coffee: #2A211B; --brown: #73563A; --gold: #C9A97E; --focus: #2A211B; --page: 1080px; }
+body { background: var(--paper-cafe); color: var(--coffee); }
+
+.serif { font-family: "Amiri", serif; font-weight: 700; }
+.latin { font-family: "Cormorant Garamond", serif; font-style: italic; font-weight: 500; }
+
+/* ---------- راس الجريدة ---------- */
+.masthead { padding-block: 22px 8px; border-block-end: 1px solid var(--coffee); text-align: center; }
+.masthead .latin { color: var(--brown); font-size: 16px; line-height: 1.4; letter-spacing: .2em; } /* لاتينية فقط */
+.masthead .serif { font-size: clamp(40px, 6vw, 64px); line-height: 1.4; }
+.masthead nav { display: flex; justify-content: center; gap: 22px; }
+.masthead nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; text-decoration: none; }
+
+/* ---------- الواجهة ---------- */
+.hero { display: grid; gap: 24px; padding-block: 22px 44px; }
+.hero img { width: 100%; background: #D8CBB8; }
+.hero-caption { display: flex; justify-content: space-between; margin-block-start: 8px; color: #6B5848; font-size: 14px; }
+.hero-caption .latin { font-size: 17px; }
+.hero h1 { font-size: clamp(46px, 6vw, 72px); line-height: 1.4; }
+.hero-text > p { margin-block-start: 14px; padding-block-start: 14px; border-block-start: 1px solid var(--coffee); color: #4D3F33; font-size: 18px; line-height: 1.9; }
+.book {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 54px;
+  margin-block-start: 22px;
+  border: 1px solid var(--coffee);
+  font-size: 17px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color .2s, color .2s;
+}
+@media (hover: hover) {
+  .book:hover { background: var(--coffee); color: var(--paper-cafe); }
+  .masthead nav a:hover { text-decoration: underline; text-underline-offset: 6px; }
+}
+
+/* ---------- قائمة الطعام ---------- */
+.menu { padding-block: 44px; background: var(--coffee); color: var(--paper-cafe); }
+.menu-head { text-align: center; }
+.menu-head .latin { color: var(--gold); font-size: 20px; line-height: 1.2; }
+.menu h2 { font-size: clamp(36px, 5vw, 52px); line-height: 1.5; }
+.menu-columns { display: grid; gap: 22px; margin-block-start: 14px; }
+.menu h3 { margin-block-end: 6px; color: var(--gold); font-size: 16px; font-weight: 700; text-align: center; }
+.menu-line { display: flex; align-items: baseline; gap: 8px; padding-block: 6px; font-size: 18px; }
+.menu-line .dots { flex: 1; border-block-end: 1px dotted #8A7A68; }
+.menu-line .serif { font-size: 22px; line-height: 1.4; }
+.menu li p { color: #BFB1A0; font-size: 15px; }
+.menu-note { margin-block-start: 20px; color: #BFB1A0; font-size: 14px; text-align: center; }
+
+/* ---------- قصتنا ---------- */
+.story { padding-block: 44px 36px; }
+.story-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: end; }
+.story-photos img { width: 100%; background: #D8CBB8; }
+.story .serif { margin-block-start: 22px; font-size: clamp(27px, 4vw, 44px); line-height: 1.7; }
+
+/* ---------- زورنا ---------- */
+.visit { margin-block-end: 56px; padding-block: 24px; border-block: 1px solid var(--coffee); }
+.visit dl { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 0; }
+.visit dt { color: var(--brown); font-size: 14px; font-weight: 700; }
+.visit dd { margin: 0; }
+.map { display: grid; place-items: center; min-height: 150px; margin-block-start: 18px; background: #D8CBB8; color: #4A3B2F; font-size: 15px; }
+
+@media (min-width: 800px) {
+  .hero { grid-template-columns: 1fr 1fr; align-items: center; gap: 56px; padding-block: 40px 72px; }
+  .hero-text { order: -1; }
+  .menu { padding-block: 72px; }
+  .menu-columns { grid-template-columns: 1fr 1fr; gap: 72px; margin-block-start: 28px; }
+  .story { display: grid; grid-template-columns: 3fr 2fr; align-items: center; gap: 56px; padding-block: 72px; }
+  .visit { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 40px; }
+  .map { margin: 0; }
+}

@@ -1,0 +1,38 @@
+/* ==========================================================================
+   demo.css: المشترك بين النماذج الثلاثة (السناك، المقهى، التعاونية):
+   الخطوط، الشريط الفوقاني، والقسم الأخير ديال واجهة.
+   كل نموذج عندو ملف CSS بوحدو فيه الألوان والشكل ديالو.
+   ========================================================================== */
+
+@font-face { font-family: "Tajawal"; src: url("../fonts/tajawal-arabic-400.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0600-06FF, U+200C-200E, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: "Tajawal"; src: url("../fonts/tajawal-arabic-500.woff2") format("woff2"); font-weight: 500; font-display: swap; unicode-range: U+0600-06FF, U+200C-200E, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: "Tajawal"; src: url("../fonts/tajawal-arabic-700.woff2") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0600-06FF, U+200C-200E, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: "Tajawal"; src: url("../fonts/tajawal-arabic-800.woff2") format("woff2"); font-weight: 800; font-display: swap; unicode-range: U+0600-06FF, U+200C-200E, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: "Tajawal"; src: url("../fonts/tajawal-latin-400.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0000-00FF, U+2000-200B, U+2010-206F; }
+@font-face { font-family: "Tajawal"; src: url("../fonts/tajawal-latin-500.woff2") format("woff2"); font-weight: 500; font-display: swap; unicode-range: U+0000-00FF, U+2000-200B, U+2010-206F; }
+@font-face { font-family: "Tajawal"; src: url("../fonts/tajawal-latin-700.woff2") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0000-00FF, U+2000-200B, U+2010-206F; }
+@font-face { font-family: "Tajawal"; src: url("../fonts/tajawal-latin-800.woff2") format("woff2"); font-weight: 800; font-display: swap; unicode-range: U+0000-00FF, U+2000-200B, U+2010-206F; }
+
+body { font-family: "Tajawal", Tahoma, sans-serif; }
+main { display: block; }
+
+/* ---------- الشريط الفوقاني: «تصميم من واجهة · نموذج» ---------- */
+.demo-bar { background: var(--brand-deep); color: var(--cream); font-size: 14px; font-weight: 700; }
+.demo-bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; max-width: none; }
+.demo-bar a { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 4px; }
+
+/* ---------- القسم الأخير: كيشرح بلي الصفحة نموذج ---------- */
+.model { padding-block: 64px 120px; background: var(--brand-deep); color: var(--cream); text-align: center; }
+.model-label {
+  display: inline-block;
+  margin-block-end: 18px;
+  padding: 6px 16px;
+  border: 1px solid var(--mint);
+  border-radius: var(--radius-pill);
+  color: var(--mint);
+  font-size: 14px;
+  font-weight: 700;
+}
+.model h2 { font-size: clamp(28px, 4vw, 42px); font-weight: 700; line-height: 1.5; }
+.model p:not(.model-label) { max-width: 520px; margin: 8px auto 26px; color: var(--cream-dim); }
+.model-home { display: block; width: fit-content; margin: 18px auto 0; padding-block: 10px; text-underline-offset: 4px; }

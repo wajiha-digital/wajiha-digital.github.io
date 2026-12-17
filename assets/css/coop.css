@@ -1,0 +1,95 @@
+/* coop.css: نموذج «تعاونية تيفاوين». ألوان الأرض، زوايا مدورة، وخط Reem Kufi. */
+@font-face { font-family: "Reem Kufi"; src: url("../fonts/reem-kufi-arabic.woff2") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0600-06FF, U+200C-200E, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: "Reem Kufi"; src: url("../fonts/reem-kufi-latin.woff2") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0000-00FF, U+2000-200B, U+2010-206F; }
+
+:root { --sand: #EFE3CC; --green: #3D5A2A; --dark: #24321F; --soft: #5E5236; --chip: #E5D5AC; --milk: #FBF6EC; --focus: #24321F; --page: 1120px; }
+body { background: var(--sand); color: var(--dark); }
+
+.kufi { font-family: "Reem Kufi", "Tajawal", sans-serif; font-weight: 700; }
+main h1, main h2 { color: var(--green); }
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding-inline: 22px;
+  border-radius: 999px;
+  background: var(--green);
+  color: var(--milk);
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color .2s;
+}
+
+.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-block: 18px; }
+.top .kufi { color: var(--green); font-size: 24px; line-height: 1.5; }
+.top p:last-child { color: var(--soft); font-size: 14px; line-height: 1.5; }
+
+/* ---------- الواجهة ---------- */
+.hero { display: grid; gap: 24px; padding-block: 4px 0; }
+.hero-photo { position: relative; }
+.hero-photo img { width: 100%; border-radius: 200px 200px 28px 28px; background: #E5D3A8; }
+.stamp {
+  position: absolute;
+  inset-block-end: -22px;
+  inset-inline-start: 6px;
+  display: grid;
+  place-items: center;
+  width: 104px;
+  height: 104px;
+  border: 2px dashed var(--green);
+  border-radius: 50%;
+  background: var(--sand);
+  color: var(--green);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: center;
+  transform: rotate(-14deg);
+}
+.hero h1 { font-size: clamp(38px, 5.4vw, 66px); line-height: 1.45; }
+.hero-text > p { margin-block-start: 10px; color: #465339; font-size: 18px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-block-start: 20px; }
+.chips li { padding: 6px 14px; border-radius: 999px; background: var(--chip); color: #54431A; font-size: 15px; font-weight: 700; }
+
+/* ---------- المنتوجات ---------- */
+.products { padding-block: 44px 0; }
+.products h2, .how h2 { font-size: clamp(28px, 4vw, 44px); line-height: 1.5; }
+.product-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-block-start: 14px; }
+.product { display: flex; flex-direction: column; padding: 10px; border: 1px solid #E0D2B2; border-radius: 20px; background: #fff; }
+.product img { width: 100%; border-radius: 14px; }
+.product h3 { margin-block-start: 10px; font-size: 17px; font-weight: 700; line-height: 1.5; }
+.product > p { color: var(--soft); font-size: 14px; }
+.product-foot { display: flex; align-items: center; justify-content: space-between; margin-block-start: auto; padding-block-start: 6px; }
+.product-foot .kufi { color: var(--green); font-size: 18px; }
+.add { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--green); color: #fff; font-size: 22px; font-weight: 700; line-height: 1; text-decoration: none; transition: background-color .2s; }
+
+/* ---------- قصتنا ---------- */
+.story { margin-block-start: 40px; padding: 26px; border-radius: 24px; background: var(--green); color: var(--milk); }
+main .story h2 { color: inherit; font-size: clamp(25px, 3vw, 36px); line-height: 1.5; }
+.story p { margin-block-start: 8px; }
+
+/* ---------- كيفاش تطلب؟ ---------- */
+.how { padding-block: 40px 56px; }
+.how ol { display: grid; gap: 12px; margin-block: 14px 24px; }
+.how li { display: flex; align-items: center; gap: 12px; }
+.how li .kufi { display: grid; flex: none; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--chip); }
+.pill-wa { width: 100%; min-height: 56px; background: var(--whatsapp); color: #0B2E17; font-size: 18px; }
+
+@media (hover: hover) {
+  .pill:hover, .add:hover { background: var(--dark); }
+  .pill-wa:hover { background: #4ADE80; }
+}
+
+@media (min-width: 800px) {
+  .hero { grid-template-columns: 1fr 440px; align-items: center; gap: 56px; padding-block: 24px; }
+  .hero-text { order: -1; }
+  .products { padding-block-start: 72px; }
+  .product-grid { grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  .story { display: grid; grid-template-columns: 1fr 2fr; align-items: center; gap: 32px; margin-block-start: 64px; padding: 44px 48px; }
+  .story p { margin: 0; font-size: 19px; }
+  .how { padding-block: 64px 80px; }
+  .how ol { grid-template-columns: repeat(3, 1fr); margin-block: 22px 30px; }
+  .pill-wa { width: auto; padding-inline: 48px; }
+}
