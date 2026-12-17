@@ -1,0 +1,207 @@
+/* ==========================================================================
+   base.css: الحوايج المشتركة بين الصفحات.
+   كنستعملو inline-start / inline-end بلاصة left / right:
+   نفس الكود كيخدم للعربية (RTL) وللفرنسية والإنجليزية (LTR).
+   ========================================================================== */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-text);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+h1, h2, h3, p, ul, ol { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+
+/* الإطار اللي كيبان ملي كتنقل بالكلافيي (Tab) */
+:focus-visible {
+  outline: 3px solid var(--focus, var(--brand));
+  outline-offset: 3px;
+}
+
+/* أي قسم غامق: النص كريمي، والإطار ديال الكلافيي كريمي حتى هو */
+.on-dark {
+  --focus: var(--cream);
+  background: var(--brand-deep);
+  color: var(--cream);
+}
+
+/* الحاوية: كتوسط المحتوى وكتخلي هامش فالجناب */
+.wrap {
+  width: 100%;
+  max-width: var(--page);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.display {
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-wrap: balance;
+}
+
+/* المربع المايل، العلامة ديال واجهة */
+.mark {
+  display: inline-block;
+  background: var(--accent);
+  border-radius: 3px;
+  transform: skewX(var(--skew));
+}
+
+/* نص كيقراوه قارئات الشاشة وما كيبانش */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* «سير للمحتوى»: كيبان غير ملي كتستعمل Tab */
+.skip-link {
+  position: absolute;
+  inset-block-start: 8px;
+  inset-inline-start: 8px;
+  z-index: 100;
+  padding: 12px 20px;
+  border-radius: var(--radius-pill);
+  background: var(--cream);
+  color: var(--brand-deep);
+  font-weight: 600;
+  transform: translateY(-200%);
+}
+.skip-link:focus { transform: none; }
+
+/* ---------- الأزرار ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  padding: 12px 30px;
+  border: 2px solid transparent;
+  border-radius: var(--radius-pill);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color .2s, color .2s, transform .2s;
+}
+.btn:active { transform: scale(.98); }
+
+.btn-accent { background: var(--accent); color: #fff; }
+.btn-outline { border-color: currentColor; }
+.btn-cream { background: var(--cream); color: var(--brand-deep); }
+.btn-small { min-height: 46px; padding: 8px 22px; font-size: 15px; }
+
+/* hover غير للأجهزة اللي عندها ماوس */
+@media (hover: hover) {
+  .btn-accent:hover { background: #9C3B26; }
+  .btn-cream:hover { background: #fff; }
+  .btn-outline:hover { background: rgb(246 239 227 / .12); }
+}
+
+/* ---------- الهيدر ---------- */
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-block: 18px;
+}
+.site-logo { display: block; flex: none; }
+.site-logo img { width: auto; height: 32px; }
+
+.header-actions { display: flex; align-items: center; gap: 18px; }
+
+.lang-switch {
+  display: flex;
+  gap: 2px;
+  padding: 4px;
+  border-radius: var(--radius-pill);
+  background: rgb(246 239 227 / .08);
+}
+.lang-switch a {
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: var(--radius-pill);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.lang-switch a[aria-current] { background: var(--cream); color: var(--brand-deep); }
+
+/* فالتيليفون ما كاينش البلاصة: زر واتساب العائم كيعوض هاد الزر */
+.header-actions .btn { display: none; }
+
+@media (min-width: 640px) {
+  .site-header { padding-block: 22px; }
+  .site-logo img { height: 46px; }
+  .header-actions .btn { display: inline-flex; }
+}
+
+/* ---------- الفوتر ---------- */
+.site-footer { color: var(--cream-dim); font-size: 14px; }
+.site-footer .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  /* بلاصة زايدة لتحت باش زر واتساب العائم ما يغطيش النص */
+  padding-block: 36px 100px;
+}
+.site-footer img { width: auto; height: 34px; }
+.site-footer a { display: inline-block; padding-block: 10px; text-underline-offset: 4px; }
+
+@media (min-width: 1100px) {
+  .site-footer .wrap { padding-block: 36px; padding-inline-end: 110px; }
+}
+
+/* ---------- زر واتساب العائم ---------- */
+.wa-float {
+  --focus: var(--brand-deep);
+  position: fixed;
+  inset-block-end: calc(16px + env(safe-area-inset-bottom));
+  inset-inline-end: 16px;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  border: 3px solid var(--cream);   /* باش يبان فوق أي خلفية */
+  border-radius: 50%;
+  background: var(--whatsapp);
+  color: var(--brand-deep);
+  box-shadow: 0 4px 14px rgb(0 0 0 / .22);
+  transition: transform .2s;
+}
+.wa-float svg { width: 30px; height: 30px; }
+@media (hover: hover) {
+  .wa-float:hover { transform: scale(1.06); }
+}
+
+/* اللي طالب من الجهاز ديالو ينقص الحركة */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

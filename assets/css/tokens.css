@@ -1,0 +1,75 @@
+/* ==========================================================================
+   tokens.css: الهوية ديال واجهة كمتغيرات.
+   بغيتي تبدل لون ولا مسافة؟ بدلو هنا، وكيتبدل فالموقع كامل.
+   ========================================================================== */
+
+/* الخطوط: ملف للعربية وملف للاتينية. المتصفح كيحمل غير اللي محتاج (unicode-range). */
+@font-face {
+  font-family: "Lemonada";
+  src: url("../fonts/lemonada-arabic.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+200C-200E, U+FB50-FDFF, U+FE70-FEFC;
+}
+@font-face {
+  font-family: "Lemonada";
+  src: url("../fonts/lemonada-latin.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-200B, U+2010-206F, U+20AC, U+2212;
+}
+@font-face {
+  font-family: "Readex Pro";
+  src: url("../fonts/readex-pro-arabic.woff2") format("woff2");
+  font-weight: 160 700;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+200C-200E, U+FB50-FDFF, U+FE70-FEFC;
+}
+@font-face {
+  font-family: "Readex Pro";
+  src: url("../fonts/readex-pro-latin.woff2") format("woff2");
+  font-weight: 160 700;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-200B, U+2010-206F, U+20AC, U+2212;
+}
+
+:root {
+  /* الألوان */
+  --brand: #0F4C4A;
+  --brand-deep: #0A3533;
+  --brand-tint: #DCE8E4;
+  --mint: #9CC9BF;         /* للتفاصيل فوق الأخضر الغامق */
+  --cream: #F6EFE3;
+  --cream-dim: #E9E1D2;    /* النص الثانوي فوق الأخضر */
+  --paper: #FFFFFF;
+  --ink: #1C2321;
+  --muted: #5A6563;
+  --line: #E3D9C7;
+  --accent: #B5472F;       /* الأحمر الآجوري */
+  --whatsapp: #25D366;
+
+  /* الخطوط */
+  --font-display: "Lemonada", "Readex Pro", sans-serif;
+  --font-text: "Readex Pro", Tahoma, sans-serif;
+
+  /* المسافات */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 40px;
+  --space-6: 64px;
+
+  /* الزوايا */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* العنصر المميز: نفس الميلان ديما */
+  --skew: -14deg;
+
+  /* العرض الأقصى، والهامش ديال الجناب (صغير فالتيليفون، كبير فالحاسوب) */
+  --page: 1240px;
+  --gutter: clamp(20px, 4vw, 32px);
+}
