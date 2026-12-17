@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TODO: ملي يكون الرابط النهائي، بدلو هنا. النماذج ما كاينينش هنا حيت عندهم noindex. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://USERNAME.github.io/wajiha-site/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://USERNAME.github.io/wajiha-site/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://USERNAME.github.io/wajiha-site/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://USERNAME.github.io/wajiha-site/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://USERNAME.github.io/wajiha-site/"/>
+  </url>
+  <url>
+    <loc>https://USERNAME.github.io/wajiha-site/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://USERNAME.github.io/wajiha-site/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://USERNAME.github.io/wajiha-site/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://USERNAME.github.io/wajiha-site/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://USERNAME.github.io/wajiha-site/"/>
+  </url>
+  <url>
+    <loc>https://USERNAME.github.io/wajiha-site/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://USERNAME.github.io/wajiha-site/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://USERNAME.github.io/wajiha-site/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://USERNAME.github.io/wajiha-site/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://USERNAME.github.io/wajiha-site/"/>
+  </url>
+</urlset>

@@ -1,0 +1,15 @@
+/* 404.css: صفحة «ما لقيناهاش» */
+body { display: flex; flex-direction: column; min-height: 100vh; min-height: 100svh; overflow-x: hidden; }
+.lost { position: relative; flex: 1; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding-block: 48px 120px; }
+.lost > .mark { position: absolute; inset-inline-end: 12%; inset-block-start: 16px; width: 64px; height: 84px; }
+.lost > :not(.mark) { position: relative; }
+.lost-code { color: var(--mint); font-size: clamp(24px, 3vw, 36px); line-height: 1.5; }
+.lost h1 { font-size: clamp(38px, 7vw, 92px); line-height: 1.5; }
+.lost > p:not(.lost-code) { margin-block: 10px 28px; color: var(--cream-dim); font-size: 19px; }
+.lost-langs { display: flex; flex-wrap: wrap; gap: 4px 28px; }
+.lost .lost-langs { margin-block: 28px 0; font-size: 16px; }
+.lost-langs a { padding-block: 10px; text-underline-offset: 4px; }
+
+@media (min-width: 800px) {
+  .lost > .mark { inset-inline-end: 8%; inset-block-start: 10%; width: 240px; height: 320px; }
+}

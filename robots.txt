@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: ملي يكون الرابط النهائي، بدلو هنا
+Sitemap: https://USERNAME.github.io/wajiha-site/sitemap.xml

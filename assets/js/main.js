@@ -46,17 +46,19 @@
     if (!("IntersectionObserver" in window)) return;
     const observer = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
-        if (!entry.isIntersecting) return;
-        entry.target.classList.add("is-visible");
-        observer.unobserve(entry.target);
+        const section = entry.target;
+        if (entry.isIntersecting) {
+          section.classList.add("is-visible");
+          observer.unobserve(section);
+        } else if (entry.boundingClientRect.top > 0) {
+          // مازال لتحت: كنخبيوه حتى يوصل ليه. اللي باين من الأول ما كنقيسوهش.
+          section.classList.add("reveal");
+        }
       });
     }, { rootMargin: "0px 0px -8% 0px" });
 
-    document.querySelectorAll("main section:not(.hero) > .wrap").forEach(function (el) {
-      // اللي باين من الأول ما كنخبيوهش.
-      if (el.getBoundingClientRect().top < window.innerHeight) return;
-      el.classList.add("reveal");
-      observer.observe(el);
+    document.querySelectorAll("main section:not(.hero) > .wrap").forEach(function (section) {
+      observer.observe(section);
     });
   }
 })();
