@@ -8,6 +8,7 @@
   <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/tokens.css">
   <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/home.css">
   <script src="assets/js/config.js" defer></script>
   <script src="assets/js/main.js" defer></script>
 </head>
@@ -29,11 +30,211 @@
   </div>
 
   <main id="main" tabindex="-1">
-    <!-- المرحلة 2 و3: الأقسام كيجيو هنا -->
-    <div class="wrap" style="padding-block: 64px 120px">
-      <h1 class="display" style="font-size: clamp(28px, 4.4vw, 64px); line-height: 1.45; color: var(--brand)">الزبون كيشوفك فالتيليفون<br>
-        قبل ما يشوف الباب.</h1>
-    </div>
+
+    <!-- Hero -->
+    <section class="hero on-dark">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1 class="display">الزبون كيشوفك فالتيليفون<br>
+            قبل ما يشوف الباب.</h1>
+          <p>كنصاوبو للمحلات الصغيرة واجهة رقمية كاملة ف 7 أيام: موقع، Google Maps، واتساب، وأول المنشورات. وكتشوف النتيجة قبل ما تخلص.</p>
+          <div class="hero-actions">
+            <a class="btn btn-accent" href="#contact">شوف مثال مجاني</a>
+            <a class="btn btn-outline" href="#services">شنو كنقدمو</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <span class="mark hero-mark-1" aria-hidden="true"></span>
+          <span class="mark hero-mark-2" aria-hidden="true"></span>
+          <img src="assets/img/hero-800.webp" srcset="assets/img/hero-400.webp 400w, assets/img/hero-600.webp 600w, assets/img/hero-800.webp 800w" sizes="(min-width: 1000px) 400px, (min-width: 560px) 480px, 92vw" width="800" height="1000" alt="مول محل مبتسم ورا الكونطوار" fetchpriority="high">
+          <p class="hero-badge"><strong class="display">7 أيام</strong> <span>من الزيارة حتى الإطلاق</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- شكون حنا -->
+    <section class="about">
+      <div class="wrap">
+        <h2 class="sr-only">شكون حنا</h2>
+        <p class="about-text display">واجهة استوديو صغير فالقنيطرة. كنخدمو بالذكاء الاصطناعي باش نعطيو للمحل الصغير جودة الماركات الكبيرة، بثمن معقول وبلا تعقيد.</p>
+        <ul class="facts">
+          <li><strong class="display">7</strong> <span>أيام باش يكون محلك فالإنترنت</span></li>
+          <li><strong class="display">0</strong> <span>درهم قبل ما يعجبك المثال</span></li>
+          <li><strong class="display">2</strong> <span>محلات فالشهر فقط، باش ناخدو الوقت</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- الخدمات -->
+    <section id="services" class="services">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="display">شنو كنقدمو</h2>
+          <p>كلشي اللي كيحتاجو محلك باش يتلقى، يتفهم، ويتواصل معاه الزبون.</p>
+        </div>
+        <ul class="service-list">
+          <li>
+            <span class="mark" aria-hidden="true"></span>
+            <h3 class="display">موقع احترافي</h3>
+            <p>صفحة سريعة ومصممة للتيليفون: صورك، المنيو ولا المنتجات، الساعات والخريطة.</p>
+          </li>
+          <li>
+            <span class="mark" aria-hidden="true"></span>
+            <h3 class="display">Google Maps</h3>
+            <p>نعمرو ونقادو صفحة المحل باش يلقاك اللي قريب منك.</p>
+          </li>
+          <li>
+            <span class="mark" aria-hidden="true"></span>
+            <h3 class="display">واتساب</h3>
+            <p>زر واحد، والزبون كيهضر معاك مباشرة.</p>
+          </li>
+          <li>
+            <span class="mark" aria-hidden="true"></span>
+            <h3 class="display">أول المنشورات</h3>
+            <p>منشورات بهوية المحل ديالك، وفيديو كيعلمك تنشر بوحدك.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- شريط الصور -->
+    <section class="strip on-dark">
+      <span class="mark strip-mark" aria-hidden="true"></span>
+      <div class="wrap">
+        <p class="strip-line display">المقهى، السناك، التعاونية، الحانوت ديال الحومة: كل محل عندو قصة، وكيستاهل واجهة تبينها.</p>
+        <div class="strip-photos">
+          <img src="assets/img/strip-front-800.webp" srcset="assets/img/strip-front-400.webp 400w, assets/img/strip-front-800.webp 800w" sizes="(min-width: 760px) 30vw, 70vw" width="800" height="1067" alt="واجهة محل صغير" loading="lazy" decoding="async">
+          <img src="assets/img/strip-phone-800.webp" srcset="assets/img/strip-phone-400.webp 400w, assets/img/strip-phone-800.webp 800w" sizes="(min-width: 760px) 30vw, 70vw" width="800" height="1067" alt="زبونة كتشوف موقع فالتيليفون" loading="lazy" decoding="async">
+          <img src="assets/img/strip-tea-800.webp" srcset="assets/img/strip-tea-400.webp 400w, assets/img/strip-tea-800.webp 800w" sizes="(min-width: 760px) 30vw, 70vw" width="800" height="1067" alt="أتاي بالنعناع" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <!-- أعمالنا -->
+    <section id="work" class="work">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="display">أعمالنا</h2>
+          <p>ثلاث مواقع صممناهم لأنواع ديال المحلات اللي كنخدمو معاهم. كل واحد بهوية وتصميم خاص بيه.</p>
+        </div>
+        <div class="work-grid">
+          <a class="work-card work-snack" href="amtila/snack/">
+            <div class="work-photo">
+              <img src="assets/img/work-snack-800.webp" srcset="assets/img/work-snack-400.webp 400w, assets/img/work-snack-800.webp 800w" sizes="(min-width: 900px) 380px, 92vw" width="800" height="600" alt="طاكوس فعلبة" loading="lazy" decoding="async">
+              <span class="work-tag">تصميم من واجهة</span>
+              <span class="mark" aria-hidden="true"></span>
+            </div>
+            <div class="work-body">
+              <span class="work-type">سناك</span>
+              <h3>سناك زعتر</h3>
+              <p>منيو بالصور وطلب فواتساب.</p>
+              <span class="work-see">شوف الموقع <span aria-hidden="true">←</span></span>
+            </div>
+          </a>
+          <a class="work-card work-cafe" href="amtila/cafe/">
+            <div class="work-photo">
+              <img src="assets/img/work-cafe-800.webp" srcset="assets/img/work-cafe-400.webp 400w, assets/img/work-cafe-800.webp 800w" sizes="(min-width: 900px) 380px, 92vw" width="800" height="600" alt="داخل المقهى" loading="lazy" decoding="async">
+              <span class="work-tag">تصميم من واجهة</span>
+              <span class="mark" aria-hidden="true"></span>
+            </div>
+            <div class="work-body">
+              <span class="work-type">مقهى</span>
+              <h3>مقهى النخلة</h3>
+              <p>منيو، ساعات، وحجز طبلة.</p>
+              <span class="work-see">شوف الموقع <span aria-hidden="true">←</span></span>
+            </div>
+          </a>
+          <a class="work-card work-coop" href="amtila/coop/">
+            <div class="work-photo">
+              <img src="assets/img/work-coop-675.webp" srcset="assets/img/work-coop-400.webp 400w, assets/img/work-coop-675.webp 675w" sizes="(min-width: 900px) 380px, 92vw" width="675" height="506" alt="امرأة كتخدم الأركان" loading="lazy" decoding="async">
+              <span class="work-tag">تصميم من واجهة</span>
+              <span class="mark" aria-hidden="true"></span>
+            </div>
+            <div class="work-body">
+              <span class="work-type">تعاونية</span>
+              <h3>تعاونية تيفاوين</h3>
+              <p>عسل، أملو وزيوت، والطلب لكل المدن.</p>
+              <span class="work-see">شوف الموقع <span aria-hidden="true">←</span></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- كيفاش كنخدمو -->
+    <section class="how on-dark">
+      <div class="wrap">
+        <h2 class="display">كيفاش كنخدمو</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-number display" aria-hidden="true">01</span>
+            <h3>كنزوروك فالمحل</h3>
+            <p>كنهضرو معاك وجه لوجه على المحل ديالك وشنو بغيتي يبان.</p>
+          </li>
+          <li>
+            <span class="step-number display" aria-hidden="true">02</span>
+            <h3>مثال بلاش</h3>
+            <p>كنصاوبو ليك نموذج الموقع بلا ما تخلص حتى درهم.</p>
+          </li>
+          <li>
+            <span class="step-number display" aria-hidden="true">03</span>
+            <h3>كتوافق وكتخلص</h3>
+            <p>ملي يعجبك المثال كنكملو الخدمة كاملة.</p>
+          </li>
+          <li>
+            <span class="step-number display" aria-hidden="true">04</span>
+            <h3>ف 7 أيام خدام</h3>
+            <p>الموقع خدام، والدومين والحسابات فسميتك.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- الأثمنة: الأرقام كيجيو من assets/js/config.js -->
+    <section id="prices" class="prices">
+      <div class="wrap">
+        <h2 class="display">الأثمنة</h2>
+        <p class="prices-sub">ثمن واضح، كتخلص مرة وحدة، وكتشوف المثال قبل ما تخلص.</p>
+        <div class="price-grid">
+          <article class="price-card">
+            <h3>الموقع</h3>
+            <p class="price"><strong class="display" data-price="site">900</strong> <span>درهم · مرة وحدة</span></p>
+            <p class="price-ask" hidden>الثمن على حساب المحل، كتب لينا</p>
+            <p>موقع ديال صفحة وحدة: الصور، المنيو ولا المنتجات، الساعات، الخريطة، زر واتساب.</p>
+            <a class="btn btn-outline" href="#contact">بغيت هادي<span class="sr-only">: الموقع</span></a>
+          </article>
+          <article class="price-card price-card-pick on-dark">
+            <span class="mark" aria-hidden="true"></span>
+            <p class="price-pick">اللي كننصحو بيها</p>
+            <h3>الموقع + الخريطة</h3>
+            <p class="price"><strong class="display" data-price="siteMaps">1200</strong> <span>درهم · مرة وحدة</span></p>
+            <p class="price-ask" hidden>الثمن على حساب المحل، كتب لينا</p>
+            <p>كلشي اللي فباقة «الموقع» + صفحة Google Maps معمرة ومنظمة.</p>
+            <a class="btn btn-accent" href="#contact">بغيت هادي<span class="sr-only">: الموقع + الخريطة</span></a>
+          </article>
+          <article class="price-card">
+            <h3>الباقة الكاملة</h3>
+            <p class="price"><strong class="display" data-price="full">1500</strong> <span>درهم · مرة وحدة</span></p>
+            <p class="price-ask" hidden>الثمن على حساب المحل، كتب لينا</p>
+            <p>كلشي اللي فباقة «الموقع + الخريطة» + أول المنشورات بهوية المحل.</p>
+            <p class="price-gift"><span class="mark" aria-hidden="true"></span><span><strong>شهر متابعة مجاني</strong> شهر واحد: 4 منشورات + تحديث الموقع إلا احتاج.</span></p>
+            <a class="btn btn-outline" href="#contact">بغيت هادي<span class="sr-only">: الباقة الكاملة</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- الدعوة للتواصل -->
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <div class="contact-text">
+          <p>الدومين، الحسابات، وكلمات السر: كلشي فسميتك. المحل ديالك، والواجهة ديالك.</p>
+          <h2 class="display">واجد يبان محلك؟</h2>
+        </div>
+        <a class="btn btn-cream" href="https://wa.me/212614976244?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%AC%D9%8A%D8%AA%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D8%AF%D9%8A%D8%A7%D9%84%D9%83%D9%85%20%D9%88%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%B4%D9%88%D9%81%20%D9%85%D8%AB%D8%A7%D9%84%20%D9%84%D9%85%D8%AD%D9%84%D9%8A" target="_blank" rel="noopener"><span>صيفط لينا فواتساب<span class="sep"> · </span><bdi class="phone" dir="ltr" data-phone>06 14 97 62 44</bdi></span></a>
+      </div>
+    </section>
+
   </main>
 
   <footer class="site-footer on-dark">
