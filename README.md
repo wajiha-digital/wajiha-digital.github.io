@@ -21,9 +21,9 @@
 - **نص:** بدلو فصفحة HTML ديال كل لغة.
 - **لون:** بدلو فـ `assets/css/tokens.css`.
 
-## قبل النشر
+## ملي تشري دومين
 
-الرابط `https://USERNAME.github.io/wajiha-site/` مؤقت. خاصو يتبدل بالرابط الحقيقي فكل الملفات
+الرابط `https://wajiha-digital.github.io/` خاصو يتبدل بالدومين الجديد فكل الملفات
 (فـ VS Code: ‏`Ctrl+Shift+H`). كاين فصفحات HTML، و`robots.txt`، و`sitemap.xml`.
 
 ## الحقوق
