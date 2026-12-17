@@ -1,4 +1,4 @@
-/* snack.css: نموذج «سناك زعتر». أصفر وكحل، وخط Lalezar. */
+/* snack.css: نموذج «سناك الحومة». أصفر وكحل، وخط Lalezar. */
 @font-face { font-family: "Lalezar"; src: url("../fonts/lalezar-arabic.woff2") format("woff2"); font-display: swap; unicode-range: U+0600-06FF, U+200C-200E, U+FB50-FDFF, U+FE70-FEFC; }
 @font-face { font-family: "Lalezar"; src: url("../fonts/lalezar-latin.woff2") format("woff2"); font-display: swap; unicode-range: U+0000-00FF, U+2000-200B, U+2010-206F; }
 
