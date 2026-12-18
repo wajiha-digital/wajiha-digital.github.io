@@ -63,6 +63,7 @@ main h1, main h2 { color: var(--green); }
 .product > p { color: var(--soft); font-size: 14px; }
 .product-foot { display: flex; align-items: center; justify-content: space-between; margin-block-start: auto; padding-block-start: 6px; }
 .product-foot .kufi { color: var(--green); font-size: 18px; }
+.product-foot .ask-price { font-size: 13px; white-space: nowrap; } /* بلا ثمن فالمرجع: ما نخترعوش رقم */
 .add { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--green); color: #fff; font-size: 22px; font-weight: 700; line-height: 1; text-decoration: none; transition: background-color .2s; }
 
 /* ---------- قصتنا ---------- */
