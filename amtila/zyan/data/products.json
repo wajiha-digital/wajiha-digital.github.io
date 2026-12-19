@@ -1,0 +1,121 @@
+{
+  "currency": "MAD",
+  "freeDeliveryThreshold": 1000,
+  "deliveryFee": 40,
+  "categories": [
+    {
+      "id": "all",
+      "label": "All products"
+    },
+    {
+      "id": "outerwear",
+      "label": "Outerwear"
+    },
+    {
+      "id": "suits",
+      "label": "Suits"
+    },
+    {
+      "id": "shirts",
+      "label": "Shirts"
+    },
+    {
+      "id": "caps",
+      "label": "Caps"
+    },
+    {
+      "id": "accessories",
+      "label": "Accessories"
+    }
+  ],
+  "products": [
+    {
+      "id": "coat",
+      "name": "Wool Overcoat",
+      "category": "outerwear",
+      "price": 1890,
+      "image": "assets/images/coat.webp",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "Heavy wool blend, fully lined",
+      "description": "A long overcoat in charcoal wool, cut close at the shoulder and falling below the knee, with three dark buttons and deep side pockets."
+    },
+    {
+      "id": "suit",
+      "name": "Three-Piece Suit",
+      "category": "suits",
+      "price": 2490,
+      "image": "assets/images/suit.webp",
+      "sizes": [
+        "46",
+        "48",
+        "50",
+        "52",
+        "54"
+      ],
+      "material": "Herringbone tweed jacket, waistcoat and trousers",
+      "description": "Grey herringbone tweed with soft shoulders and notch lapels. The five-button waistcoat completes the look, with or without the jacket."
+    },
+    {
+      "id": "waistcoat",
+      "name": "Tweed Waistcoat",
+      "category": "suits",
+      "price": 690,
+      "image": "assets/images/waistcoat.webp",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "Brown tweed with a faint windowpane check",
+      "description": "Four welt pockets and a buttonhole for a watch chain. Wear it over a white shirt for a simple, sharp outfit."
+    },
+    {
+      "id": "shirt",
+      "name": "Vintage Shirt",
+      "category": "shirts",
+      "price": 390,
+      "image": "assets/images/shirt.webp",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "Off-white cotton with a band collar",
+      "description": "A collarless shirt in soft cotton. Pairs with braces, a waistcoat or the full suit. Braces are not included."
+    },
+    {
+      "id": "cap",
+      "name": "Flat Cap",
+      "category": "caps",
+      "price": 290,
+      "image": "assets/images/cap.webp",
+      "sizes": [
+        "56",
+        "57",
+        "58",
+        "59"
+      ],
+      "material": "Herringbone wool with a quilted lining",
+      "description": "The finishing touch: a grey herringbone flat cap with a stitched peak that keeps its shape."
+    },
+    {
+      "id": "watch",
+      "name": "Pocket Watch",
+      "category": "accessories",
+      "price": 450,
+      "image": "assets/images/watch.webp",
+      "sizes": [
+        "One size"
+      ],
+      "material": "Silver-tone case with a curb chain",
+      "description": "A pocket watch with Roman numerals and a small seconds dial, on a chain that clips to your waistcoat."
+    }
+  ]
+}

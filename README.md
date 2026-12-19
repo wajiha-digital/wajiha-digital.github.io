@@ -7,7 +7,7 @@
 | البلاصة | شنو فيها |
 |---|---|
 | `index.html` و`fr/index.html` و`en/index.html` | الصفحة الرئيسية بثلاث لغات |
-| `amtila/` | النماذج: السناك، المقهى، التعاونية، والصالون (BERVANI) بثلاث لغات |
+| `amtila/` | النماذج: السناك، المقهى، التعاونية، الصالون (BERVANI) بثلاث لغات، والمتجر (ZYAN Style) بالإنجليزية |
 | `404.html` | صفحة «ما لقيناهاش» |
 | `assets/js/config.js` | رقم واتساب، إنستغرام، والأثمنة |
 | `assets/css/tokens.css` | الألوان، الخطوط، والمسافات |
@@ -20,6 +20,7 @@
 - **نخبي الأثمنة:** دير `showPrices: false` فـ `config.js`.
 - **نص:** بدلو فصفحة HTML ديال كل لغة.
 - **لون:** بدلو فـ `assets/css/tokens.css`.
+- **منتج ولا ثمن فمتجر ZYAN:** بدلو فـ `amtila/zyan/data/products.json`.
 
 ## ملي تشري دومين
 
@@ -29,4 +30,5 @@
 ## الحقوق
 
 - الصور من Unsplash، والمصادر فـ `assets/photos/CREDITS.tsv`.
+- صور المتجر ZYAN Style خاصة بهاد النموذج.
 - الخطوط برخصة SIL Open Font License، والرخص فـ `assets/fonts/`.

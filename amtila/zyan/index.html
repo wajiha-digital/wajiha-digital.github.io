@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZYAN Style · Wajiha sample</title>
+<meta name="description" content="ZYAN Style: a sample online store designed by Wajiha, not a real shop.">
+<!-- نموذج، ماشي محل حقيقي: ما بغيناهش يبان فـ Google -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F4F2EE">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111111'/%3E%3Cpath d='M9 8h14v4l-8 8h8v4H9v-4l8-8H9z' fill='%23F4F2EE'/%3E%3C/svg%3E">
+<link rel="preload" href="../../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+<script src="../../assets/js/config.js" defer></script>
+<script src="../../assets/js/main.js" defer></script>
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wajiha · واجهة">
+<meta property="og:title" content="ZYAN Style · Wajiha sample">
+<meta property="og:description" content="Designed by Wajiha · Sample">
+<meta property="og:url" content="https://wajiha-digital.github.io/amtila/zyan/">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://wajiha-digital.github.io/amtila/zyan/assets/images/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Man in a wool overcoat and flat cap in front of the word ZYAN">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<button class="skip-link" type="button" id="skip-link">Skip to content</button>
+
+<div class="demo-bar">
+  <span>Designed by Wajiha · Sample</span>
+  <a href="../../en/">Back to Wajiha</a>
+</div>
+
+<div class="container">
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Categories">
+      <a href="#/shop">Shop all</a>
+      <a href="#/shop/outerwear">Outerwear</a>
+      <a href="#/shop/suits">Suits</a>
+      <a href="#/shop/caps">Caps</a>
+      <a href="#/shop/accessories">Accessories</a>
+    </nav>
+
+    <a class="logo" href="#/" aria-label="ZYAN Style home">
+      <span class="logo-name">ZYAN STYLE</span>
+      <span class="logo-tagline">HERITAGE · CHARACTER · TIMELESS</span>
+    </a>
+
+    <div class="site-tools">
+      <button class="tool" type="button" id="search-open" aria-label="Search" aria-haspopup="dialog">
+        <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      </button>
+      <a class="tool" href="#/account" aria-label="Your orders">
+        <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+      </a>
+      <a class="tool" href="#/wishlist" id="wishlist-link" aria-label="Wishlist, 0 saved">
+        <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg>
+        <span id="wishlist-count" aria-live="polite">0</span>
+      </a>
+      <a class="tool" href="#/cart" id="cart-link" aria-label="Cart, 0 items">
+        <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span id="cart-count" aria-live="polite">CART (0)</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- js/app.js draws the current page in here -->
+  <main id="main">
+    <p class="boot-message" id="boot-message">Loading the store…</p>
+    <noscript><p class="boot-message">This store needs JavaScript. Please turn it on and reload the page.</p></noscript>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <div>
+      <div class="footer-name">ZYAN STYLE</div>
+      <p class="footer-copy">© 2027 ZYAN STYLE. All rights reserved.</p>
+    </div>
+
+    <div class="newsletter">
+      <form id="newsletter-form" novalidate>
+        <label for="news-email">Join our newsletter for new arrivals and offers</label>
+        <div class="newsletter-row">
+          <input id="news-email" name="email" type="email" placeholder="Your email" autocomplete="email" aria-describedby="news-error" required>
+          <button type="submit">Subscribe</button>
+        </div>
+        <p class="newsletter-error" id="news-error" role="alert"></p>
+      </form>
+      <p class="newsletter-status" id="news-status" role="status" tabindex="-1"></p>
+    </div>
+
+    <nav class="footer-nav" aria-label="Legal">
+      <a href="#/privacy">Privacy</a>
+      <a href="#/terms">Terms</a>
+      <a href="#/contact">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<aside class="model" aria-label="About this sample">
+  <p class="model-label">Designed by Wajiha · Sample</p>
+  <h2>This store isn’t real, but yours could look like this.</h2>
+  <p>On your website, the order goes to your shop’s WhatsApp.</p>
+  <a class="model-button" href="https://wa.me/212614976244?text=Hello%2C%20I%20saw%20the%20%E2%80%9CZYAN%20Style%E2%80%9D%20sample%20on%20your%20website%20and%20I%20would%20like%20one%20like%20it%20for%20my%20shop" target="_blank" rel="noopener">I want one like this</a>
+  <a class="model-home" href="../../en/">Back to Wajiha</a>
+</aside>
+
+<dialog class="viewer" id="viewer" aria-labelledby="viewer-title">
+  <div class="viewer-bar">
+    <p id="viewer-title"></p>
+    <button type="button" id="viewer-zoom">Zoom in</button>
+    <button type="button" data-close>Close</button>
+  </div>
+  <div class="viewer-stage" id="viewer-stage" tabindex="0" role="group" aria-label="Photo. When zoomed in, scroll to move around.">
+    <img id="viewer-image" alt="" width="720" height="960">
+  </div>
+</dialog>
+
+<dialog class="search-dialog" id="search-dialog" aria-label="Search products">
+  <form id="search-form" role="search">
+    <label class="sr-only" for="search-input">Search products</label>
+    <input id="search-input" type="search" placeholder="Search by name, type or fabric" autocomplete="off" enterkeyhint="search">
+    <button class="btn btn-filled" type="submit">Search</button>
+    <button class="btn btn-outlined" type="button" data-close>Close</button>
+  </form>
+  <p class="search-count" id="search-count" role="status"></p>
+  <div id="search-suggestions"></div>
+</dialog>
+
+<script>
+  // Browsers block modules when a page is opened by double-click (file://). Say so instead of staying blank.
+  if (location.protocol === 'file:') {
+    document.getElementById('boot-message').textContent =
+      'This store must run through a local server. Open it from the Wajiha website.';
+  }
+</script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
