@@ -150,6 +150,11 @@ a { color: inherit; }
 /* فالتيليفون ما كاينش البلاصة: زر واتساب العائم كيعوض هاد الزر */
 .header-actions .btn { display: none; }
 
+/* التيليفونات الصغار بزاف (320): كنصغرو اللوغو باش أزرار اللغة ما يخرجوش من الشاشة */
+@media (max-width: 339px) {
+  .site-logo img { height: 24px; }
+}
+
 @media (min-width: 640px) {
   .site-header { padding-block: 22px; }
   .site-logo img { height: 46px; }

@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BERVANI · Modèle Wajiha</title>
+  <meta name="description" content="BERVANI : un modèle de site conçu par Wajiha, pas un vrai salon.">
+  <!-- نموذج، ماشي محل حقيقي: ما بغيناهش يبان فـ Google -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0E0E0E">
+  <link rel="icon" href="../../assets/icons/favicon.ico" sizes="32x32">
+  <link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="../../assets/icons/site.webmanifest">
+  <link rel="preload" href="../../assets/fonts/cinzel-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/demo.css">
+  <link rel="stylesheet" href="../../assets/css/salon.css">
+  <script src="../../assets/js/config.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+  <script src="../../assets/js/salon.js" defer></script>
+
+  <link rel="alternate" hreflang="fr" href="https://wajiha-digital.github.io/amtila/salon/">
+  <link rel="alternate" hreflang="en" href="https://wajiha-digital.github.io/amtila/salon/en/">
+  <link rel="alternate" hreflang="ar" href="https://wajiha-digital.github.io/amtila/salon/ar/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wajiha · واجهة">
+  <meta property="og:title" content="BERVANI · Modèle Wajiha">
+  <meta property="og:description" content="Design Wajiha · Modèle">
+  <meta property="og:url" content="https://wajiha-digital.github.io/amtila/salon/">
+  <meta property="og:locale" content="fr_MA">
+  <meta property="og:image" content="https://wajiha-digital.github.io/assets/img/bervani/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Fauteuils de barbier en cuir noir sous une lumière chaude, avec le logo BERVANI">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <div class="demo-bar on-dark">
+    <div class="wrap">
+      <span>Design Wajiha · Modèle</span>
+      <a href="../../fr/">Retour à Wajiha</a>
+    </div>
+  </div>
+
+  <!-- شريط الصالون: كيبقى الفوق باش الزبون يرجع للأثمنة فين ما كان -->
+  <header class="top">
+    <div class="wrap">
+      <a class="top-logo" href="#main"><img src="../../assets/img/bervani/logo.svg" width="600" height="203" alt="BERVANI, haut de page"></a>
+      <nav aria-label="Sections de la page">
+        <a href="#booking">Services</a>
+        <a href="#visit">Adresse</a>
+        <a href="#gallery">Photos</a>
+      </nav>
+      <nav class="langs" aria-label="Langue">
+        <a href="./" lang="fr" hreflang="fr" aria-current="page"><span aria-hidden="true">FR</span><span class="sr-only">Français</span></a>
+        <a href="en/" lang="en" hreflang="en"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a>
+        <a href="ar/" lang="ar" hreflang="ar"><span aria-hidden="true">ع</span><span class="sr-only">العربية</span></a>
+      </nav>
+      <a class="gold-btn top-book" href="#booking">Réserver</a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- الصورة الأولى: غير اللوغو، بلا حتى كتابة أخرى -->
+    <header class="hero">
+      <picture>
+        <source media="(max-width: 700px)" srcset="../../assets/img/bervani/01-salon-m.webp" width="800" height="890">
+        <img class="hero-photo" src="../../assets/img/bervani/01-salon.webp" width="1800" height="1196" alt="Trois fauteuils de barbier en cuir noir face aux miroirs, sous une lumière chaude" fetchpriority="high">
+      </picture>
+      <h1><img src="../../assets/img/bervani/logo.svg" width="600" height="203" alt="BERVANI"></h1>
+    </header>
+
+    <!-- إلا بدلتي أوقات العمل، بدلها حتى لتحت فـ id="opens" و id="closes"، وفآخر الصفحة (class="end").
+         والأوقات والأثمنة مكتوبين فثلاث صفحات: salon/ وsalon/en/ وsalon/ar/ -->
+    <ul class="facts wrap">
+      <li>Tous les jours <bdi dir="ltr">10:00 – 21:00</bdi></li>
+      <li>Centre-ville, Kénitra</li>
+      <li>Avec ou sans rendez-vous</li>
+    </ul>
+
+    <section class="house wrap" aria-labelledby="house-title">
+      <h2 id="house-title">À propos</h2>
+      <p class="house-text">Bervani est un barbier raffiné et luxueux au centre-ville, connu pour l’expérience de ses barbiers, la qualité de leur travail et ses rendez-vous à l’heure.</p>
+      <a class="gold-btn" href="#booking">Réserver</a>
+    </section>
+
+    <img class="full" src="../../assets/img/bervani/07-hallaq.webp" srcset="../../assets/img/bervani/07-hallaq-s.webp 800w, ../../assets/img/bervani/07-hallaq.webp 1800w" sizes="100vw" width="1800" height="1200" alt="Barbier en chemise blanche soignant la barbe d’un client" loading="lazy">
+
+    <div class="booking wrap" id="booking">
+      <noscript><p>Activez JavaScript dans votre navigateur pour choisir un horaire.</p></noscript>
+
+      <!-- رقم الواتساب ديال الصالون: data-whatsapp="2126..."، وخاوي حيت هادا نموذج -->
+      <form id="booking-form" data-whatsapp="" autocomplete="off">
+        <h2>Nos services</h2>
+        <fieldset>
+          <legend>Choisissez un service</legend>
+          <div class="services">
+            <label class="pick">
+              <input type="radio" name="service" value="0" data-ar="قص الشعر" data-minutes="30" checked>
+              <span class="service-name"><span class="service-title">Coupe</span><span class="service-time">30 min</span></span>
+              <span class="service-price"><b>70</b> DH</span>
+            </label>
+            <label class="pick">
+              <input type="radio" name="service" value="6" data-ar="قص شعر الأطفال" data-minutes="30">
+              <span class="service-name"><span class="service-title">Coupe enfant</span><span class="service-time">30 min</span></span>
+              <span class="service-price"><b>50</b> DH</span>
+            </label>
+            <label class="pick">
+              <input type="radio" name="service" value="1" data-ar="اللحية بالموس" data-minutes="30">
+              <span class="service-name"><span class="service-title">Barbe au rasoir</span><span class="service-time">30 min</span></span>
+              <span class="service-price"><b>40</b> DH</span>
+            </label>
+            <label class="pick">
+              <input type="radio" name="service" value="2" data-ar="الشعر واللحية" data-minutes="60">
+              <span class="service-name"><span class="service-title">Coupe et barbe</span><span class="service-time">1 h</span></span>
+              <span class="service-price"><b>100</b> DH</span>
+            </label>
+            <label class="pick">
+              <input type="radio" name="service" value="3" data-ar="العناية بالوجه" data-minutes="30">
+              <span class="service-name"><span class="service-title">Soin du visage</span><span class="service-time">30 min</span></span>
+              <span class="service-price"><b>80</b> DH</span>
+            </label>
+            <label class="pick">
+              <input type="radio" name="service" value="4" data-ar="الحلاقة الكاملة" data-minutes="90">
+              <span class="service-name"><span class="service-title">Le rituel complet</span><span class="service-time">1 h 30, cheveux, barbe et visage</span></span>
+              <span class="service-price"><b>160</b> DH</span>
+            </label>
+            <label class="pick">
+              <input type="radio" name="service" value="5" data-ar="حلاقة العريس" data-minutes="120">
+              <span class="service-name"><span class="service-title">Le marié</span><span class="service-time">2 h, le rituel complet avec essai de la coiffure</span></span>
+              <span class="service-price"><b>250</b> DH</span>
+            </label>
+          </div>
+        </fieldset>
+        <div data-needs-js hidden>
+        <h2>Réservation</h2>
+        <fieldset>
+          <legend>Choisissez le jour</legend>
+          <div class="days" id="days"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Choisissez l’heure</legend>
+          <div class="slots" id="slots"></div>
+          <p class="moved" id="moved" role="status"></p>
+        </fieldset>
+        <label class="field-label" for="customer">Votre nom</label>
+        <input class="name-input" id="customer" name="customer" type="text" autocomplete="name" maxlength="40">
+        </div>
+      </form>
+
+      <section class="ticket" id="ticket" aria-labelledby="ticket-title" data-needs-js hidden>
+        <h2 id="ticket-title">Votre rendez-vous</h2>
+        <div aria-live="polite" aria-atomic="true">
+          <p class="ticket-time"><bdi dir="ltr" id="ticket-time"></bdi></p>
+          <p class="ticket-day" id="ticket-day"></p>
+        </div>
+        <dl>
+          <div><dt>Service</dt><dd id="ticket-service"></dd></div>
+          <div><dt>Fin</dt><dd><bdi dir="ltr" id="ticket-end"></bdi></dd></div>
+          <div><dt>Prix</dt><dd id="ticket-price"></dd></div>
+        </dl>
+        <details class="message-box" id="message-box">
+          <summary>Votre message est prêt</summary>
+          <p class="message" id="message"></p>
+        </details>
+        <a class="send" id="send" href="#model">Envoyer sur WhatsApp</a>
+        <p class="pending">Le rendez-vous est confirmé après la réponse du salon sur WhatsApp.</p>
+      </section>
+    </div>
+
+    <section class="faq wrap" aria-labelledby="faq-title">
+      <h2 id="faq-title">Questions</h2>
+      <div>
+        <details>
+          <summary>Peut-on venir sans rendez-vous ?</summary>
+          <p>Oui, selon les places disponibles.</p>
+        </details>
+        <details>
+          <summary>Comment payer ?</summary>
+          <p>En espèces, au salon.</p>
+        </details>
+        <details>
+          <summary>Et si je suis en retard ?</summary>
+          <p>Prévenez-nous par message, nous vous attendons 10 minutes.</p>
+        </details>
+        <details>
+          <summary>Comment annuler ?</summary>
+          <p>Par message WhatsApp, sans frais.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="visit" id="visit">
+      <div class="wrap">
+      <div>
+        <h2>Horaires</h2>
+        <p class="hours"><span>Tous les jours</span> <bdi dir="ltr"><time id="opens">10:00</time> – <time id="closes">21:00</time></bdi></p>
+      </div>
+      <div>
+        <h2>Nous trouver</h2>
+        <p class="address">Centre-ville, Kénitra</p>
+        <!-- محل حقيقي: بدل الروابط بـ tel:+212... وبرابط الخريطة ديالو -->
+        <div class="contact">
+          <a href="#model">Appeler <bdi dir="ltr">06 00 00 00 00</bdi></a>
+          <a href="#model">Itinéraire</a>
+        </div>
+        <p class="sample">Adresse et téléphone donnés en exemple : ce salon est un modèle.</p>
+      </div>
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <!-- فالتيليفون: الصور كيتمشاو بالصبع -->
+      <div class="photos" role="group" aria-label="Photos du salon" tabindex="0">
+      <img class="half dim" src="../../assets/img/bervani/19-qassa.webp" srcset="../../assets/img/bervani/19-qassa-s.webp 800w, ../../assets/img/bervani/19-qassa.webp 1200w" sizes="(min-width: 900px) 50vw, min(80vw, 420px)" width="1200" height="690" alt="Dégradé avec barbe dessinée" loading="lazy">
+      <img class="half face" src="../../assets/img/bervani/18-natija.webp" srcset="../../assets/img/bervani/18-natija-s.webp 800w, ../../assets/img/bervani/18-natija.webp 1000w" sizes="(min-width: 900px) 50vw, min(80vw, 420px)" width="1000" height="1500" alt="Homme à la barbe soignée sur fond noir" loading="lazy">
+      <img class="third" src="../../assets/img/bervani/21-tadrija.webp" srcset="../../assets/img/bervani/21-tadrija-s.webp 800w, ../../assets/img/bervani/21-tadrija.webp 1200w" sizes="(min-width: 900px) 33vw, min(80vw, 420px)" width="1200" height="900" alt="Dégradé net sur le côté, le barbier trace le contour du front" loading="lazy">
+      <img class="third" src="../../assets/img/bervani/20-mqas.webp" srcset="../../assets/img/bervani/20-mqas-s.webp 800w, ../../assets/img/bervani/20-mqas.webp 1200w" sizes="(min-width: 900px) 33vw, min(80vw, 420px)" width="1200" height="900" alt="Barbier coupant les cheveux aux ciseaux et au peigne" loading="lazy">
+      <img class="third warm" src="../../assets/img/bervani/22-tasriha.webp" srcset="../../assets/img/bervani/22-tasriha-s.webp 800w, ../../assets/img/bervani/22-tasriha.webp 1200w" sizes="(min-width: 900px) 33vw, min(80vw, 420px)" width="1200" height="900" alt="Homme aux cheveux coiffés et à la barbe courte" loading="lazy">
+      <img class="wide" src="../../assets/img/bervani/12-raghwa.webp" srcset="../../assets/img/bervani/12-raghwa-s.webp 800w, ../../assets/img/bervani/12-raghwa.webp 1200w" sizes="(min-width: 900px) 67vw, min(80vw, 420px)" width="1200" height="560" alt="Rasage au rasoir et à la mousse" loading="lazy">
+      <img class="side" src="../../assets/img/bervani/09-lhya.webp" srcset="../../assets/img/bervani/09-lhya-s.webp 800w, ../../assets/img/bervani/09-lhya.webp 1200w" sizes="(min-width: 900px) 33vw, min(80vw, 420px)" width="1200" height="800" alt="Barbier dessinant la barbe d’un client allongé" loading="lazy">
+      <img class="half" src="../../assets/img/bervani/03-korsi.webp" srcset="../../assets/img/bervani/03-korsi-s.webp 800w, ../../assets/img/bervani/03-korsi.webp 1200w" sizes="(min-width: 900px) 50vw, min(80vw, 420px)" width="1200" height="800" alt="Fauteuil de barbier classique en cuir brun" loading="lazy">
+      <img class="half" src="../../assets/img/bervani/02-karasi.webp" srcset="../../assets/img/bervani/02-karasi-s.webp 800w, ../../assets/img/bervani/02-karasi.webp 1200w" sizes="(min-width: 900px) 50vw, min(80vw, 420px)" width="1200" height="800" alt="Fauteuil en cuir devant des étagères et des miroirs" loading="lazy">
+      </div>
+      <p>Photos d’illustration, Unsplash.</p>
+    </section>
+
+  </main>
+
+  <!-- نهاية الصالون -->
+  <footer class="end">
+    <div class="wrap">
+      <img src="../../assets/img/bervani/logo.svg" width="600" height="203" alt="BERVANI" loading="lazy">
+      <p>Tous les jours <bdi dir="ltr">10:00 – 21:00</bdi></p>
+      <p>Centre-ville, Kénitra</p>
+      <p><a href="#model"><bdi dir="ltr">06 00 00 00 00</bdi></a></p>
+    </div>
+  </footer>
+
+  <!-- الشريط لتحت فالتيليفون: كيدي للحجز، ووسط الحجز كيبين شنو اختار الزبون -->
+  <nav class="bar" id="bar" aria-label="Réservation rapide">
+    <a class="bar-main" data-bar="book" href="#booking">Réserver</a>
+    <a class="bar-call" data-bar="book" href="#visit">Appeler</a>
+    <a class="bar-main" data-bar="confirm" href="#ticket" hidden><span id="bar-summary"></span> <b>Vérifier</b></a>
+  </nav>
+
+  <!-- زر الحجز ديال النموذج كيجيب الزائر لهنا، حيت المحل ماشي حقيقي -->
+  <footer id="model" class="model on-dark" tabindex="-1">
+    <div class="wrap">
+      <p class="model-label">Design Wajiha · Modèle</p>
+      <h2>Ce salon n’existe pas, mais le vôtre peut avoir un site comme celui-ci.</h2>
+      <p>Sur votre site, le bouton de réservation ouvre directement le WhatsApp de votre commerce.</p>
+      <a class="btn btn-accent" href="https://wa.me/212614976244?text=Bonjour%2C%20j%E2%80%99ai%20vu%20le%20mod%C3%A8le%20%C2%AB%20BERVANI%20%C2%BB%20sur%20votre%20site%20et%20je%20voudrais%20un%20site%20comme%20celui-ci%20pour%20mon%20commerce" target="_blank" rel="noopener">Je veux un site comme celui-ci</a>
+      <a class="model-home" href="../../fr/">Retour à Wajiha</a>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/212614976244?text=Bonjour%2C%20j%E2%80%99ai%20vu%20le%20mod%C3%A8le%20%C2%AB%20BERVANI%20%C2%BB%20sur%20votre%20site%20et%20je%20voudrais%20un%20site%20comme%20celui-ci%20pour%20mon%20commerce" target="_blank" rel="noopener" aria-label="Je veux un site comme celui-ci : écrire à Wajiha sur WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+  </a>
+</body>
+</html>

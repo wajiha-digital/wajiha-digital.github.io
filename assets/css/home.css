@@ -6,6 +6,13 @@
 
 /* الخطوط ديال سميات المحلات فبطاقات «أعمالنا» */
 @font-face {
+  font-family: "Cinzel";
+  src: url("../fonts/cinzel-latin.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+  unicode-range: U+0000-00FF;
+}
+@font-face {
   font-family: "Lalezar";
   src: url("../fonts/lalezar-arabic.woff2") format("woff2");
   font-display: swap;
@@ -198,6 +205,7 @@ h2.display { font-size: clamp(32px, 4.2vw, 52px); line-height: 1.5; }
 .work-snack { --shop-bg: #111111; --shop-fg: #FFC72C; --shop-accent: #E63A1E; --shop-font: "Lalezar"; }
 .work-cafe  { --shop-bg: #2B1D14; --shop-fg: #F3EBDD; --shop-accent: #8C5A2B; --shop-font: "El Messiri"; }
 .work-coop  { --shop-bg: #EFE4C8; --shop-fg: #24321F; --shop-accent: #F2C766; --shop-font: "Reem Kufi"; }
+.work-salon { --shop-bg: #0E0E0E; --shop-fg: #E2C78F; --shop-accent: #C2A15F; --shop-font: "Cinzel"; }
 
 .work-photo { position: relative; }
 .work-photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
@@ -223,6 +231,7 @@ h2.display { font-size: clamp(32px, 4.2vw, 52px); line-height: 1.5; }
 .work-type { font-size: 14px; font-weight: 600; }
 .work-card h3 { font-family: var(--shop-font), var(--font-text); font-size: 38px; font-weight: 700; line-height: 1.4; }
 .work-snack h3 { font-weight: 400; }   /* Lalezar عندو وزن واحد */
+.work-salon h3 { font-weight: 500; }   /* حتى Cinzel */
 .work-card p { font-size: 16px; line-height: 1.7; }
 .work-see { margin-block-start: auto; padding-block-start: 14px; font-size: 15px; font-weight: 700; }
 
@@ -231,8 +240,8 @@ h2.display { font-size: clamp(32px, 4.2vw, 52px); line-height: 1.5; }
   .work-card:hover { transform: translateY(-4px); }
   .work-card:hover .work-see { text-decoration: underline; text-underline-offset: 5px; }
 }
-@media (min-width: 900px) {
-  .work-grid { grid-template-columns: repeat(3, 1fr); }
+@media (min-width: 700px) {
+  .work-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
 /* ---------- كيفاش كنخدمو ---------- */
