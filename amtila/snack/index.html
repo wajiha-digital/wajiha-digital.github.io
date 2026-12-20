@@ -1,142 +1,104 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>سناك الحومة · نموذج من واجهة</title>
-  <meta name="description" content="سناك الحومة: نموذج ديال موقع من تصميم واجهة، ماشي محل حقيقي.">
-  <!-- نموذج، ماشي محل حقيقي: ما بغيناهش يبان فـ Google -->
-  <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#0A3533">
-  <link rel="icon" href="../../assets/icons/favicon.ico" sizes="32x32">
-  <link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
-  <link rel="manifest" href="../../assets/icons/site.webmanifest">
-  <link rel="preload" href="../../assets/fonts/lalezar-arabic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="../../assets/fonts/tajawal-arabic-800.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../assets/css/tokens.css">
-  <link rel="stylesheet" href="../../assets/css/base.css">
-  <link rel="stylesheet" href="../../assets/css/demo.css">
-  <link rel="stylesheet" href="../../assets/css/snack.css">
-  <script src="../../assets/js/config.js" defer></script>
-  <script src="../../assets/js/main.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3ADDA عضة · نموذج من واجهة</title>
+<meta name="description" content="3ADDA: نموذج ديال متجر سناك من تصميم واجهة، ماشي محل حقيقي.">
+<!-- نموذج، ماشي محل حقيقي: ما بغيناهش يبان فـ Google -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FFC93C">
+<script>
+  // اللغة والاتجاه قبل ما تبان الصفحة، باش ما تقلبش قدام الزائر.
+  (function () {
+    var lang = new URLSearchParams(location.search).get('lang');
+    if (lang === 'fr' || lang === 'en') {
+      document.documentElement.lang = lang;
+      document.documentElement.dir = 'ltr';
+    }
+  })();
+</script>
+<link rel="icon" href="assets/images/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/lalezar-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css?v=7">
+<script src="../../assets/js/config.js" defer></script>
 
-  <!-- ملي تشري دومين، بدل https://wajiha-digital.github.io/ فكل الملفات -->
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Wajiha · واجهة">
-  <meta property="og:title" content="سناك الحومة · نموذج من واجهة">
-  <meta property="og:description" content="تصميم من واجهة · نموذج">
-  <meta property="og:url" content="https://wajiha-digital.github.io/amtila/snack/">
-  <meta property="og:locale" content="ar_MA">
-  <meta property="og:image" content="https://wajiha-digital.github.io/assets/img/og-ar.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="واجهة، استوديو رقمي فالقنيطرة">
-  <meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wajiha · واجهة">
+<meta property="og:title" content="3ADDA عضة · نموذج من واجهة">
+<meta property="og:description" content="تصميم من واجهة · نموذج">
+<meta property="og:url" content="https://wajiha-digital.github.io/amtila/snack/">
+<meta property="og:locale" content="ar_MA">
+<meta property="og:image" content="https://wajiha-digital.github.io/amtila/snack/assets/images/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="برگر فعلبة صفراء على شكل فم محلول، وعليها 3ADDA">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
-  <a class="skip-link" href="#main">سير للمحتوى</a>
+<button class="skip-link" type="button" id="skip-link" data-t="skip">سير للمحتوى</button>
 
-  <div class="demo-bar on-dark">
-    <div class="wrap">
-      <span>تصميم من واجهة · نموذج</span>
-      <a href="../../">رجوع لواجهة</a>
+<div class="demo-bar">
+  <span data-t="sample">تصميم من واجهة · نموذج</span>
+  <a href="../../" data-wajiha data-t="back">رجوع لواجهة</a>
+</div>
+
+<header class="site-header">
+  <div class="site-header-inner">
+    <div class="pill">
+      <a class="logo" href="#/" aria-label="3ADDA"><img src="assets/images/logo.svg" alt="" width="362" height="186"></a>
+      <!-- js/app.js كيعمرها بالأصناف والتصاور ديالهم -->
+      <nav class="site-nav" id="site-nav" data-label="foodNav"></nav>
+      <nav class="languages" data-label="language">
+        <a data-lang="ar" lang="ar" hreflang="ar" href="./"><span class="long">العربية</span><span aria-hidden="true">ع</span></a>
+        <a data-lang="fr" lang="fr" hreflang="fr" href="?lang=fr"><span class="long">Français</span><span aria-hidden="true">FR</span></a>
+        <a data-lang="en" lang="en" hreflang="en" href="?lang=en"><span class="long">English</span><span aria-hidden="true">EN</span></a>
+      </nav>
     </div>
+    <a class="cart-link" href="#/cart" data-cart>
+      <span class="bag"><img src="assets/images/bag-s.webp" alt="" width="312" height="400"><span class="cart-count" id="cart-count" data-count="0">0</span></span>
+      <span class="cart-words"><span data-t="cart">السلة</span><span class="cart-total" id="cart-total"></span></span>
+    </a>
   </div>
+</header>
 
-  <header class="top">
-    <div class="wrap">
-      <span class="big">الحومة<span class="red">.</span></span>
-      <span>مفتوح حتى <bdi dir="ltr">00:00</bdi></span>
-    </div>
-  </header>
+<nav class="strip" id="strip" data-label="foodNav"></nav>
 
-  <main id="main" tabindex="-1">
+<!-- البار ديال التليفون: لتحت، حدا الصبع -->
+<nav class="dock" data-label="menuNav">
+  <a href="#/food"><img src="assets/images/box-s.webp" alt="" width="349" height="400"><span data-t="order">الماكلة</span></a>
+  <a href="#/drinks"><img src="assets/images/cola-s.webp" alt="" width="206" height="400"><span data-t="drinks">المشروبات</span></a>
+  <a href="#/cart" data-cart><span class="bag"><img src="assets/images/bag-s.webp" alt="" width="312" height="400"><span class="cart-count" data-count="0">0</span></span><span data-t="cart">السلة</span></a>
+</nav>
 
-    <section class="hero wrap">
-      <div>
-        <h1 class="big">جوعان<span class="red">؟</span></h1>
-        <p class="hero-tag big">طاكوس سخون</p>
-      </div>
-      <div class="hero-photo">
-        <img class="photo" src="../../assets/img/snack-hero-800.webp" srcset="../../assets/img/snack-hero-400.webp 400w, ../../assets/img/snack-hero-600.webp 600w, ../../assets/img/snack-hero-800.webp 800w" sizes="(min-width: 840px) 420px, 92vw" width="800" height="1000" alt="طاكوس" fetchpriority="high">
-        <a class="sticker" href="#model"><span class="big">اطلب</span><span>فواتساب</span></a>
-      </div>
-    </section>
+<!-- js/app.js كيرسم الصفحة هنا -->
+<main id="main">
+  <noscript><p class="boot-message">هاد المتجر كيحتاج JavaScript. خدمو وعاود حل الصفحة.</p></noscript>
+</main>
 
-    <div class="ticker">طاكوس ✦ بانيني ✦ سندويتشات ✦ عصير طري ✦ التوصيل فالحي<span aria-hidden="true"> ✦ طاكوس ✦ بانيني ✦ سندويتشات ✦ عصير طري ✦ التوصيل فالحي ✦ طاكوس ✦ بانيني ✦ سندويتشات ✦ عصير طري ✦ التوصيل فالحي</span></div>
+<footer class="site-footer">
+  <img src="assets/images/logo.svg" alt="3ADDA" width="362" height="186" loading="lazy">
+  <nav data-label="menuNav">
+    <a href="#/food" data-t="order">الماكلة</a>
+    <a href="#/drinks" data-t="drinks">المشروبات</a>
+    <a href="#/where" data-t="where">فين حنا</a>
+  </nav>
+  <p data-t="invented">السمية، المنتجات والأثمنة غير مثال.</p>
+</footer>
 
-    <section class="menu wrap">
-      <h2 class="big">قائمة الطعام</h2>
-      <div class="menu-list">
-        <ul>
-          <li>
-            <span class="menu-number big" aria-hidden="true">01</span>
-            <div class="menu-text">
-              <h3>طاكوس دجاج</h3>
-              <p>فريت · صوص فروماج · دجاج مشوي</p>
-            </div>
-            <span class="menu-price big">35<span class="sr-only"> درهم</span></span>
-          </li>
-          <li>
-            <span class="menu-number big" aria-hidden="true">02</span>
-            <div class="menu-text">
-              <h3>طاكوس ميكس</h3>
-              <p>دجاج · كفتة · صوص الدار</p>
-            </div>
-            <span class="menu-price big">45<span class="sr-only"> درهم</span></span>
-          </li>
-          <li>
-            <span class="menu-number big" aria-hidden="true">03</span>
-            <div class="menu-text">
-              <h3>بانيني تونة</h3>
-              <p>تونة · فروماج · زيتون</p>
-            </div>
-            <span class="menu-price big">25<span class="sr-only"> درهم</span></span>
-          </li>
-          <li>
-            <span class="menu-number big" aria-hidden="true">04</span>
-            <div class="menu-text">
-              <h3>عصير فريز</h3>
-              <p>طري كل نهار</p>
-            </div>
-            <span class="menu-price big">15<span class="sr-only"> درهم</span></span>
-          </li>
-        </ul>
-        <p class="menu-note">الأثمنة بالدرهم</p>
-      </div>
-    </section>
+<aside class="model">
+  <p class="model-label" data-t="sample">تصميم من واجهة · نموذج</p>
+  <h2 data-t="modelTitle">هاد المحل ماشي حقيقي، ولكن ديالك يقدر يبان هكا.</h2>
+  <p data-t="modelText">فالموقع ديالك، الطلب كيوصل لواتساب ديال محلك.</p>
+  <a class="model-button" id="model-button" href="https://wa.me/212614976244" target="_blank" rel="noopener" data-t="modelButton">بغيت بحال هادا لمحلي</a>
+  <a class="model-home" href="../../" data-wajiha data-t="back">رجوع لواجهة</a>
+</aside>
 
-    <div class="photos wrap">
-      <img class="photo" src="../../assets/img/snack-sandwich-600.webp" srcset="../../assets/img/snack-sandwich-300.webp 300w, ../../assets/img/snack-sandwich-600.webp 600w" sizes="(min-width: 1120px) 530px, 46vw" width="600" height="600" alt="سندويتشات" loading="lazy" decoding="async">
-      <img class="photo" src="../../assets/img/snack-table-600.webp" srcset="../../assets/img/snack-table-300.webp 300w, ../../assets/img/snack-table-600.webp 600w" sizes="(min-width: 1120px) 530px, 46vw" width="600" height="600" alt="طبلة فيها طاكوس وسندويتشات" loading="lazy" decoding="async">
-    </div>
+<div class="toast" id="toast" role="status"></div>
 
-    <div class="wrap">
-      <section class="where">
-        <div>
-          <h2 class="big">فين؟</h2>
-          <p>وسط المدينة · كل نهار <bdi dir="ltr">12:00 – 00:00</bdi></p>
-        </div>
-        <a class="order" href="#model">اطلب دابا فواتساب</a>
-      </section>
-    </div>
+<!-- السؤال على المشروب، كيبان مرة وحدة من بعد ما تزيد أول ماكلة -->
+<dialog class="ask" id="ask" aria-labelledby="ask-title"></dialog>
 
-  </main>
-
-  <!-- أزرار الطلب ديال النموذج كيجيبو الزائر لهنا، حيت المحل ماشي حقيقي -->
-  <footer id="model" class="model on-dark" tabindex="-1">
-    <div class="wrap">
-      <p class="model-label">تصميم من واجهة · نموذج</p>
-      <h2>هاد المحل ماشي حقيقي، ولكن ديالك يقدر يبان هكا.</h2>
-      <p>فالموقع ديالك، أزرار الطلب كيحلو واتساب ديال محلك نيشان.</p>
-      <a class="btn btn-accent" href="https://wa.me/212614976244?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%B4%D9%81%D8%AA%20%D9%86%D9%85%D9%88%D8%B0%D8%AC%20%C2%AB%D8%B3%D9%86%D8%A7%D9%83%20%D8%A7%D9%84%D8%AD%D9%88%D9%85%D8%A9%C2%BB%20%D9%81%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D8%AF%D9%8A%D8%A7%D9%84%D9%83%D9%85%20%D9%88%D8%A8%D8%BA%D9%8A%D8%AA%20%D8%A8%D8%AD%D8%A7%D9%84%D9%88%20%D9%84%D9%85%D8%AD%D9%84%D9%8A" target="_blank" rel="noopener">بغيت بحال هادا لمحلي</a>
-      <a class="model-home" href="../../">رجوع لواجهة</a>
-    </div>
-  </footer>
-
-  <a class="wa-float" href="https://wa.me/212614976244?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%B4%D9%81%D8%AA%20%D9%86%D9%85%D9%88%D8%B0%D8%AC%20%C2%AB%D8%B3%D9%86%D8%A7%D9%83%20%D8%A7%D9%84%D8%AD%D9%88%D9%85%D8%A9%C2%BB%20%D9%81%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D8%AF%D9%8A%D8%A7%D9%84%D9%83%D9%85%20%D9%88%D8%A8%D8%BA%D9%8A%D8%AA%20%D8%A8%D8%AD%D8%A7%D9%84%D9%88%20%D9%84%D9%85%D8%AD%D9%84%D9%8A" target="_blank" rel="noopener" aria-label="بغيت بحال هادا لمحلي، صيفط لواجهة فواتساب">
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-  </a>
+<script type="module" src="js/app.js?v=7"></script>
 </body>
 </html>

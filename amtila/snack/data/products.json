@@ -1,0 +1,134 @@
+{
+  "deliveryFee": 10,
+  "groups": {
+    "size": {
+      "type": "one", "options": [
+        { "id": "normal", "add": 0, "name": { "ar": "عادي", "fr": "Normal", "en": "Regular" } },
+        { "id": "big", "add": 10, "name": { "ar": "كبير", "fr": "Grand", "en": "Large" } },
+        { "id": "family", "add": 25, "name": { "ar": "عائلي", "fr": "Familial", "en": "Family" } }
+      ]
+    },
+    "friesSize": {
+      "type": "one", "options": [
+        { "id": "small", "add": 0, "name": { "ar": "صغيرة", "fr": "Petites", "en": "Small" } },
+        { "id": "medium", "add": 5, "name": { "ar": "متوسطة", "fr": "Moyennes", "en": "Medium" } },
+        { "id": "large", "add": 10, "name": { "ar": "كبيرة", "fr": "Grandes", "en": "Large" } }
+      ]
+    },
+    "juice": {
+      "type": "one", "included": true, "products": ["orange", "fraise"]
+    },
+    "sauce": {
+      "type": "many", "max": 2, "options": [
+        { "id": "cheese", "add": 0, "name": { "ar": "فروماج", "fr": "Fromagère", "en": "Cheese" } },
+        { "id": "hot", "add": 0, "name": { "ar": "حارة", "fr": "Piquante", "en": "Hot" } },
+        { "id": "garlic", "add": 0, "name": { "ar": "ثوم", "fr": "Ail", "en": "Garlic" } },
+        { "id": "mayo", "add": 0, "name": { "ar": "مايونيز", "fr": "Mayonnaise", "en": "Mayo" } },
+        { "id": "ketchup", "add": 0, "name": { "ar": "كيتشوب", "fr": "Ketchup", "en": "Ketchup" } },
+        { "id": "bbq", "add": 0, "name": { "ar": "باربكيو", "fr": "Barbecue", "en": "Barbecue" } }
+      ]
+    },
+    "without": {
+      "type": "many", "options": [
+        { "id": "lettuce", "add": 0, "name": { "ar": "بلا خس", "fr": "Sans salade", "en": "No lettuce" } },
+        { "id": "tomato", "add": 0, "name": { "ar": "بلا مطيشة", "fr": "Sans tomate", "en": "No tomato" } },
+        { "id": "fries", "add": 0, "name": { "ar": "بلا فريت الداخل", "fr": "Sans frites dedans", "en": "No fries inside" } }
+      ]
+    },
+    "extras": {
+      "type": "many", "options": [
+        { "id": "cheese", "add": 5, "name": { "ar": "فروماج", "fr": "Fromage", "en": "Cheese" } }
+      ]
+    },
+    "fries": {
+      "type": "one", "options": [
+        { "id": "none", "add": 0, "name": { "ar": "بلا فريت", "fr": "Sans frites", "en": "No fries" } },
+        { "id": "small", "add": 10, "name": { "ar": "صغيرة", "fr": "Petites", "en": "Small" } },
+        { "id": "medium", "add": 15, "name": { "ar": "متوسطة", "fr": "Moyennes", "en": "Medium" } },
+        { "id": "large", "add": 20, "name": { "ar": "كبيرة", "fr": "Grandes", "en": "Large" } }
+      ]
+    },
+    "drink": {
+      "type": "one", "products": ["orange", "fraise", "cola", "citron", "water"], "options": [
+        { "id": "none", "add": 0, "name": { "ar": "بلا مشروب", "fr": "Sans boisson", "en": "No drink" } }
+      ]
+    }
+  },
+  "products": [
+    {
+      "id": "tacos", "kind": "food", "price": 45, "width": 472, "height": 806,
+      "choices": ["size", "sauce", "without", "extras", "fries", "drink"],
+      "without": ["fries"],
+      "tooth": { "ar": "طاكوس", "fr": "Tacos", "en": "Tacos" },
+      "name": { "ar": "طاكوس لحم", "fr": "Tacos viande", "en": "Beef tacos" },
+      "text": { "ar": "لحم، فريت، صوص فروماج", "fr": "Viande, frites, sauce fromagère", "en": "Beef, fries, cheese sauce" }
+    },
+    {
+      "id": "burger", "image": "box", "kind": "food", "price": 45, "width": 742, "height": 850,
+      "choices": ["sauce", "without", "extras", "fries", "drink"],
+      "without": ["lettuce", "tomato"],
+      "tooth": { "ar": "برگر", "fr": "Burger", "en": "Burger" },
+      "name": { "ar": "برگر كلاسيك", "fr": "Burger classique", "en": "Classic burger" },
+      "text": { "ar": "لحم، فروماج، خس، مطيشة", "fr": "Viande, fromage, salade, tomate", "en": "Beef, cheese, lettuce, tomato" }
+    },
+    {
+      "id": "crispy", "image": "crisp", "kind": "food", "price": 40, "width": 650, "height": 820,
+      "tooth": { "ar": "كريسبي", "fr": "Crispy", "en": "Crispy" },
+      "choices": ["sauce", "without", "extras", "fries", "drink"],
+      "without": ["lettuce"],
+      "name": { "ar": "برگر كريسبي", "fr": "Burger crispy", "en": "Crispy burger" },
+      "text": { "ar": "دجاج مقرمش وصوص الدار", "fr": "Poulet croustillant, sauce maison", "en": "Crispy chicken, house sauce" }
+    },
+    {
+      "id": "panini", "image": "panin", "kind": "food", "price": 25, "width": 388, "height": 820,
+      "choices": ["sauce", "extras", "fries", "drink"],
+      "tooth": { "ar": "بانيني", "fr": "Panini", "en": "Panini" },
+      "name": { "ar": "بانيني فروماج", "fr": "Panini fromage", "en": "Cheese panini" },
+      "text": { "ar": "خبز مشوي وفروماج دايب", "fr": "Pain grillé, fromage fondu", "en": "Toasted bread, melted cheese" }
+    },
+    {
+      "id": "fries", "kind": "food", "price": 10, "width": 455, "height": 544,
+      "choices": ["friesSize", "extras", "sauce"],
+      "tooth": { "ar": "فريت", "fr": "Frites", "en": "Fries" },
+      "name": { "ar": "فريت", "fr": "Frites", "en": "Fries" },
+      "text": { "ar": "مقلية فالحين", "fr": "Frites minute", "en": "Freshly fried" }
+    },
+    {
+      "id": "combo", "kind": "food", "price": 30, "width": 455, "height": 820,
+      "choices": ["friesSize", "juice", "extras", "sauce"],
+      "tooth": { "ar": "فريت وعصير", "fr": "Frites et jus", "en": "Fries and juice" },
+      "name": { "ar": "فريت وعصير", "fr": "Frites et jus", "en": "Fries and juice" },
+      "text": { "ar": "فريت مقلية فالحين وعصير على ذوقك", "fr": "Frites minute et jus au choix", "en": "Freshly fried fries and the juice you like" }
+    },
+    {
+      "id": "orange", "kind": "drink", "price": 15, "width": 306, "height": 799, "choices": [],
+      "tooth": { "ar": "عصير ليمون", "fr": "Orange", "en": "Orange" },
+      "name": { "ar": "عصير ليمون", "fr": "Jus d’orange", "en": "Orange juice" },
+      "text": { "ar": "معصور طري", "fr": "Pressé frais", "en": "Freshly squeezed" }
+    },
+    {
+      "id": "fraise", "kind": "drink", "price": 15, "width": 298, "height": 799, "choices": [],
+      "tooth": { "ar": "عصير الفريز", "fr": "Fraise", "en": "Straw\u00adberry" },
+      "name": { "ar": "عصير الفريز", "fr": "Jus de fraise", "en": "Strawberry juice" },
+      "text": { "ar": "فريز طري", "fr": "Fraises fraîches", "en": "Fresh strawberries" }
+    },
+    {
+      "id": "cola", "kind": "drink", "can": true, "price": 10, "width": 328, "height": 637, "choices": [],
+      "tooth": { "ar": "كولا", "fr": "Cola", "en": "Cola" },
+      "name": { "ar": "كولا", "fr": "Cola", "en": "Cola" },
+      "text": { "ar": "كانيط باردة", "fr": "Canette bien fraîche", "en": "Ice-cold can" }
+    },
+    {
+      "id": "citron", "kind": "drink", "can": true, "price": 10, "width": 318, "height": 637, "choices": [],
+      "tooth": { "ar": "حامض", "fr": "Citron", "en": "Lemon" },
+      "name": { "ar": "غازي بالحامض", "fr": "Soda citron", "en": "Lemon soda" },
+      "text": { "ar": "كانيط باردة", "fr": "Canette bien fraîche", "en": "Ice-cold can" }
+    },
+    {
+      "id": "water", "image": "ma", "kind": "drink", "price": 5, "width": 271, "height": 820, "choices": [],
+      "tooth": { "ar": "الماء", "fr": "Eau", "en": "Water" },
+      "name": { "ar": "الماء", "fr": "Eau", "en": "Water" },
+      "text": { "ar": "قرعة صغيرة", "fr": "Petite bouteille", "en": "Small bottle" }
+    }
+  ]
+}

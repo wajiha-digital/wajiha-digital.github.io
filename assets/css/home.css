@@ -26,6 +26,12 @@
   unicode-range: U+0600-06FF, U+200C-200E, U+FB50-FDFF, U+FE70-FEFC;
 }
 @font-face {
+  font-family: "Lalezar";
+  src: url("../fonts/lalezar-latin.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+0000-02FF, U+2000-200B, U+2010-206F;
+}
+@font-face {
   font-family: "El Messiri";
   src: url("../fonts/el-messiri-arabic.woff2") format("woff2");
   font-weight: 700;
@@ -209,7 +215,7 @@ h2.display { font-size: clamp(32px, 4.2vw, 52px); line-height: 1.5; }
   color: var(--shop-fg);
   text-decoration: none;
 }
-.work-snack { --shop-bg: #111111; --shop-fg: #FFC72C; --shop-accent: #E63A1E; --shop-font: "Lalezar"; }
+.work-snack { --shop-bg: #FFC93C; --shop-fg: #5E0815; --shop-accent: #D9200F; --shop-font: "Lalezar"; }
 .work-cafe  { --shop-bg: #2B1D14; --shop-fg: #F3EBDD; --shop-accent: #8C5A2B; --shop-font: "El Messiri"; }
 .work-coop  { --shop-bg: #EFE4C8; --shop-fg: #24321F; --shop-accent: #F2C766; --shop-font: "Reem Kufi"; }
 .work-salon { --shop-bg: #0E0E0E; --shop-fg: #E2C78F; --shop-accent: #C2A15F; --shop-font: "Cinzel"; }
