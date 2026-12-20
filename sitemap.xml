@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- ملي تشري دومين، بدل الرابط هنا. النماذج ما كاينينش هنا حيت عندهم noindex. -->
+<!-- النماذج ما كاينينش هنا حيت عندهم noindex. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://wajiha-digital.github.io/</loc>
@@ -21,5 +21,68 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://wajiha-digital.github.io/fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wajiha-digital.github.io/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wajiha-digital.github.io/"/>
+  </url>
+  <url>
+    <loc>https://wajiha-digital.github.io/aamal.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wajiha-digital.github.io/aamal.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wajiha-digital.github.io/fr/aamal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wajiha-digital.github.io/en/aamal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wajiha-digital.github.io/aamal.html"/>
+  </url>
+  <url>
+    <loc>https://wajiha-digital.github.io/fr/aamal.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wajiha-digital.github.io/aamal.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wajiha-digital.github.io/fr/aamal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wajiha-digital.github.io/en/aamal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wajiha-digital.github.io/aamal.html"/>
+  </url>
+  <url>
+    <loc>https://wajiha-digital.github.io/en/aamal.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wajiha-digital.github.io/aamal.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wajiha-digital.github.io/fr/aamal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wajiha-digital.github.io/en/aamal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wajiha-digital.github.io/aamal.html"/>
+  </url>
+  <url>
+    <loc>https://wajiha-digital.github.io/baqat.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wajiha-digital.github.io/baqat.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wajiha-digital.github.io/fr/baqat.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wajiha-digital.github.io/en/baqat.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wajiha-digital.github.io/baqat.html"/>
+  </url>
+  <url>
+    <loc>https://wajiha-digital.github.io/fr/baqat.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wajiha-digital.github.io/baqat.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wajiha-digital.github.io/fr/baqat.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wajiha-digital.github.io/en/baqat.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wajiha-digital.github.io/baqat.html"/>
+  </url>
+  <url>
+    <loc>https://wajiha-digital.github.io/en/baqat.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wajiha-digital.github.io/baqat.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wajiha-digital.github.io/fr/baqat.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wajiha-digital.github.io/en/baqat.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wajiha-digital.github.io/baqat.html"/>
+  </url>
+  <url>
+    <loc>https://wajiha-digital.github.io/man-nahnu.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wajiha-digital.github.io/man-nahnu.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wajiha-digital.github.io/fr/man-nahnu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wajiha-digital.github.io/en/man-nahnu.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wajiha-digital.github.io/man-nahnu.html"/>
+  </url>
+  <url>
+    <loc>https://wajiha-digital.github.io/fr/man-nahnu.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wajiha-digital.github.io/man-nahnu.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wajiha-digital.github.io/fr/man-nahnu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wajiha-digital.github.io/en/man-nahnu.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wajiha-digital.github.io/man-nahnu.html"/>
+  </url>
+  <url>
+    <loc>https://wajiha-digital.github.io/en/man-nahnu.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wajiha-digital.github.io/man-nahnu.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wajiha-digital.github.io/fr/man-nahnu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wajiha-digital.github.io/en/man-nahnu.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wajiha-digital.github.io/man-nahnu.html"/>
   </url>
 </urlset>

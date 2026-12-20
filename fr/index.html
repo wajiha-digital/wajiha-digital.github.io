@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Création de site web à Kénitra | Wajiha</title>
-  <meta name="description" content="Studio digital à Kénitra. Nous créons la vitrine digitale des petits commerces en 7 jours : site, Google Maps et WhatsApp. Vous voyez le résultat avant de payer.">
-  <meta name="theme-color" content="#0F4C4A">
+  <meta name="description" content="Studio digital à Kénitra. Nous créons la vitrine digitale des petits commerces en 7 jours : site, Google Maps et WhatsApp. Vous voyez le résultat avant de payer.">
+  <meta name="theme-color" content="#0A3533">
   <link rel="icon" href="../assets/icons/favicon.ico" sizes="32x32">
   <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
@@ -14,11 +14,10 @@
   <link rel="preload" href="../assets/fonts/readex-pro-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../assets/css/tokens.css">
   <link rel="stylesheet" href="../assets/css/base.css">
-  <link rel="stylesheet" href="../assets/css/home.css">
+  <link rel="stylesheet" href="../assets/css/site.css">
   <script src="../assets/js/config.js" defer></script>
-  <script src="../assets/js/main.js" defer></script>
+  <script src="../assets/js/site.js" defer></script>
 
-  <!-- ملي تشري دومين، بدل https://wajiha-digital.github.io/ فكل الملفات -->
   <link rel="canonical" href="https://wajiha-digital.github.io/fr/">
   <link rel="alternate" hreflang="ar" href="https://wajiha-digital.github.io/">
   <link rel="alternate" hreflang="fr" href="https://wajiha-digital.github.io/fr/">
@@ -27,7 +26,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Wajiha · واجهة">
   <meta property="og:title" content="Création de site web à Kénitra | Wajiha">
-  <meta property="og:description" content="Studio digital à Kénitra. Nous créons la vitrine digitale des petits commerces en 7 jours : site, Google Maps et WhatsApp. Vous voyez le résultat avant de payer.">
+  <meta property="og:description" content="Studio digital à Kénitra. Nous créons la vitrine digitale des petits commerces en 7 jours : site, Google Maps et WhatsApp. Vous voyez le résultat avant de payer.">
   <meta property="og:url" content="https://wajiha-digital.github.io/fr/">
   <meta property="og:locale" content="fr_MA">
   <meta property="og:image" content="https://wajiha-digital.github.io/assets/img/og-fr.jpg">
@@ -42,7 +41,7 @@
     "@id": "https://wajiha-digital.github.io/#wajiha",
     "name": "Wajiha",
     "alternateName": "واجهة",
-    "description": "Studio digital à Kénitra. Nous créons la vitrine digitale des petits commerces en 7 jours : site, Google Maps et WhatsApp. Vous voyez le résultat avant de payer.",
+    "description": "Studio digital à Kénitra. Nous créons la vitrine digitale des petits commerces en 7 jours : site, Google Maps et WhatsApp. Vous voyez le résultat avant de payer.",
     "url": "https://wajiha-digital.github.io/",
     "logo": "https://wajiha-digital.github.io/assets/icons/icon-512.png",
     "image": "https://wajiha-digital.github.io/assets/img/og-fr.jpg",
@@ -60,265 +59,65 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Aller au contenu</a>
-
-  <div class="on-dark">
-    <header class="wrap site-header">
-      <a class="site-logo" href="./"><img src="../assets/logo/wajiha-horizontal-cream.svg" alt="Wajiha, page d’accueil" width="224" height="46"></a>
-      <div class="header-actions">
-        <nav class="lang-switch" aria-label="Langue">
-          <a href="../" lang="ar" hreflang="ar"><span aria-hidden="true">ع</span><span class="sr-only">العربية</span></a>
-          <a href="./" lang="fr" hreflang="fr" aria-current="page"><span aria-hidden="true">FR</span><span class="sr-only">Français</span></a>
-          <a href="../en/" lang="en" hreflang="en"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a>
-        </nav>
-        <a class="btn btn-accent btn-small" href="#contact">Nous contacter</a>
-      </div>
-    </header>
-  </div>
-
+  <header class="top"><div class="wrap">
+    <a class="logo" href="./"><img src="../assets/logo/wajiha-horizontal-cream.svg" alt="Wajiha, page d’accueil" width="195" height="40"></a>
+    <nav aria-label="Pages"><a href="aamal.html">Réalisations</a><a href="baqat.html">Tarifs</a><a href="man-nahnu.html">À propos</a></nav>
+    <div class="langs" role="group" aria-label="Langue"><a href="../" lang="ar" hreflang="ar"><span aria-hidden="true">ع</span><span class="sr-only">العربية</span></a><a href="./" lang="fr" hreflang="fr" aria-current="true"><span aria-hidden="true">FR</span><span class="sr-only">Français</span></a><a href="../en/" lang="en" hreflang="en"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></div>
+    <a class="btn btn-accent" href="https://wa.me/212614976244?text=Bonjour%2C%20je%20viens%20de%20votre%20site%20et%20je%20voudrais%20voir%20un%20exemple%20pour%20mon%20commerce" target="_blank" rel="noopener">Nous contacter</a>
+  </div></header>
   <main id="main" tabindex="-1">
 
-    <!-- Hero -->
-    <section class="hero on-dark">
+    <section class="hero on-dark under-top">
+      <span class="shape s1"></span><span class="shape s2"></span><span class="shape s3"></span>
       <div class="wrap hero-grid">
         <div class="hero-text">
-          <h1 class="display">Vos clients vous voient<br>
-            sur leur téléphone<br>
-            avant de voir votre porte.</h1>
-          <p>Nous créons la vitrine digitale des petits commerces en 7 jours : site, Google Maps, WhatsApp et premières publications. Vous voyez le résultat avant de payer.</p>
-          <div class="hero-actions">
-            <a class="btn btn-accent" href="#contact">Voir un exemple gratuit</a>
-            <a class="btn btn-outline" href="#services">Nos services</a>
+          <h1 class="display">Vos clients vous voient sur leur téléphone avant de voir votre&nbsp;porte.</h1>
+          <p class="lead">Nous créons la vitrine digitale des petits commerces en 7&nbsp;jours. Vous voyez le résultat avant de payer.</p>
+          <a class="btn btn-accent" href="https://wa.me/212614976244?text=Bonjour%2C%20je%20viens%20de%20votre%20site%20et%20je%20voudrais%20voir%20un%20exemple%20pour%20mon%20commerce" target="_blank" rel="noopener">Voir un exemple gratuit</a>
+        </div>
+        <div class="sites">
+          <h2 class="display">Exemples de réalisations</h2>
+          <div class="names">
+            <button type="button" data-img="../assets/img/work/snack-fr-p.webp" data-url="../amtila/snack/?lang=fr" data-name="3ADDA عضة" data-alt="Le site 3ADDA عضة sur téléphone" aria-pressed="true"><i class="mark"></i><b><bdi>3ADDA عضة</bdi></b><small>Snack</small></button>
+            <button type="button" data-img="../assets/img/work/salon-fr-p.webp" data-url="../amtila/salon/" data-name="BERVANI" data-alt="Le site BERVANI sur téléphone" aria-pressed="false"><i class="mark"></i><b><bdi>BERVANI</bdi></b><small>Barbier</small></button>
+            <button type="button" data-img="../assets/img/work/cafe-p.webp" data-url="../amtila/cafe/" data-name="مقهى النخلة" data-alt="Le site مقهى النخلة sur téléphone" aria-pressed="false"><i class="mark"></i><b><bdi>مقهى النخلة</bdi></b><small>Café</small></button>
+            <button type="button" data-img="../assets/img/work/coop-p.webp" data-url="../amtila/coop/" data-name="تعاونية تيفاوين" data-alt="Le site تعاونية تيفاوين sur téléphone" aria-pressed="false"><i class="mark"></i><b><bdi>تعاونية تيفاوين</bdi></b><small>Coopérative</small></button>
+            <button type="button" data-img="../assets/img/work/zyan-p.webp" data-url="../amtila/zyan/" data-name="ZYAN STYLE" data-alt="Le site ZYAN STYLE sur téléphone" aria-pressed="false"><i class="mark"></i><b><bdi>ZYAN STYLE</bdi></b><small>Vêtements</small></button>
           </div>
+          <div class="open-site"><a class="btn btn-outline" id="open" href="../amtila/snack/?lang=fr">Voir le site<span class="sr-only"> 3ADDA عضة</span></a><button type="button" class="btn btn-cream" id="try" data-on="Essayer ici" data-off="Arrêter l’essai" hidden>Essayer ici</button></div>
         </div>
-        <div class="hero-media">
-          <span class="mark hero-mark-1" aria-hidden="true"></span>
-          <span class="mark hero-mark-2" aria-hidden="true"></span>
-          <img src="../assets/img/hero-800.webp" srcset="../assets/img/hero-400.webp 400w, ../assets/img/hero-600.webp 600w, ../assets/img/hero-800.webp 800w" sizes="(min-width: 1000px) 400px, (min-width: 560px) 480px, 92vw" width="800" height="1000" alt="Vendeur d’oranges marocain en djellaba derrière son étal" fetchpriority="high">
-          <p class="hero-badge"><strong class="display">7 jours</strong> <span>de la visite au lancement</span></p>
-        </div>
+        <div class="phone"><div class="screen"><img src="../assets/img/work/snack-fr-p.webp" width="624" height="1350" alt="Le site 3ADDA عضة sur téléphone" fetchpriority="high"></div></div>
       </div>
     </section>
 
-    <!-- شكون حنا -->
-    <section class="about">
-      <div class="wrap">
-        <h2 class="sr-only">Qui sommes-nous</h2>
-        <p class="about-text display">Wajiha est un petit studio basé à Kénitra. Nous offrons aux petits commerces la qualité des grandes marques, à un prix juste et sans complication.</p>
-        <ul class="facts">
-          <li><strong class="display">7</strong> <span>jours pour être en ligne</span></li>
-          <li><strong class="display">0</strong> <span>dirham avant d’approuver l’exemple</span></li>
-          <li><strong class="display">2</strong> <span>commerces par mois, pour prendre le temps</span></li>
-        </ul>
-      </div>
-    </section>
+    <section class="band"><div class="wrap intro">
+      <p class="say">Nous offrons aux petits commerces la qualité des grandes marques, à un prix juste et sans complication.</p>
+      <ul class="facts">
+        <li><strong>7</strong> <span>jours de la visite au lancement</span></li>
+        <li><strong>0</strong> <span>dirham avant d’approuver l’exemple</span></li>
+        <li><strong>2</strong> <span>commerces par mois, pour prendre le temps</span></li>
+      </ul>
+    </div></section>
 
-    <!-- الخدمات -->
-    <section id="services" class="services">
-      <div class="wrap">
-        <div class="section-head">
-          <h2 class="display">Ce que nous faisons</h2>
-          <p>Tout ce qu’il faut pour que vos clients vous trouvent, vous comprennent et vous écrivent.</p>
-        </div>
-        <ul class="service-list">
-          <li>
-            <span class="mark" aria-hidden="true"></span>
-            <h3 class="display">Site web professionnel</h3>
-            <p>Une page rapide pensée pour mobile : vos photos, menu ou produits, horaires et plan.</p>
-          </li>
-          <li>
-            <span class="mark" aria-hidden="true"></span>
-            <h3 class="display">Google Maps</h3>
-            <p>Nous complétons et optimisons votre fiche pour que les gens autour de vous vous trouvent.</p>
-          </li>
-          <li>
-            <span class="mark" aria-hidden="true"></span>
-            <h3 class="display">WhatsApp</h3>
-            <p>Un bouton, et le client vous écrit directement.</p>
-          </li>
-          <li>
-            <span class="mark" aria-hidden="true"></span>
-            <h3 class="display">Premières publications</h3>
-            <p>Des publications à votre image, et une vidéo pour publier seul.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
+    <section class="band offer"><div class="wrap offer-grid">
+      <div><h2 class="h2">Ce que nous faisons</h2><p class="lead">Tout ce qu’il faut pour que vos clients vous trouvent, vous comprennent et vous écrivent.</p><a class="btn btn-outline" href="baqat.html">Voir les tarifs</a></div>
+      <ul class="rows">
+        <li><i class="mark"></i><h3>Site web professionnel</h3><p>Une page rapide pensée pour mobile : vos photos, menu ou produits, horaires et plan.</p></li>
+        <li><i class="mark"></i><h3>Google Maps</h3><p>Nous complétons et optimisons votre fiche pour que les gens autour de vous vous trouvent.</p></li>
+        <li><i class="mark"></i><h3>WhatsApp</h3><p>Un bouton, et le client vous écrit directement.</p></li>
+        <li><i class="mark"></i><h3>Premières publications</h3><p>Des publications à votre image, et une vidéo pour publier seul.</p></li>
+      </ul>
+    </div></section>
 
-    <!-- شريط الصور -->
-    <section class="strip on-dark">
-      <span class="mark strip-mark" aria-hidden="true"></span>
-      <div class="wrap">
-        <p class="strip-line display">Café, snack, coopérative, épicerie de quartier : chaque commerce a une histoire qui mérite une vraie vitrine.</p>
-        <div class="strip-photos">
-          <img src="../assets/img/strip-front-800.webp" srcset="../assets/img/strip-front-400.webp 400w, ../assets/img/strip-front-800.webp 800w" sizes="(min-width: 760px) 30vw, 70vw" width="800" height="1067" alt="La devanture d’une petite boutique" loading="lazy" decoding="async">
-          <img src="../assets/img/strip-phone-800.webp" srcset="../assets/img/strip-phone-400.webp 400w, ../assets/img/strip-phone-800.webp 800w" sizes="(min-width: 760px) 30vw, 70vw" width="800" height="1067" alt="Une cliente consulte un site sur son téléphone" loading="lazy" decoding="async">
-          <img src="../assets/img/strip-tea-800.webp" srcset="../assets/img/strip-tea-400.webp 400w, ../assets/img/strip-tea-800.webp 800w" sizes="(min-width: 760px) 30vw, 70vw" width="800" height="1067" alt="Thé à la menthe" loading="lazy" decoding="async">
-        </div>
-      </div>
-    </section>
-
-    <!-- أعمالنا -->
-    <section id="work" class="work">
-      <div class="wrap">
-        <div class="section-head">
-          <h2 class="display">Nos réalisations</h2>
-          <p>Cinq exemples conçus pour les commerces avec qui nous travaillons, chacun avec sa propre identité.</p>
-        </div>
-        <div class="work-grid">
-          <a class="work-card work-snack" href="../amtila/snack/?lang=fr">
-            <div class="work-photo">
-              <img src="../assets/img/work-snack-800.webp" srcset="../assets/img/work-snack-400.webp 400w, ../assets/img/work-snack-800.webp 800w" sizes="(min-width: 700px) 46vw, 92vw" width="800" height="600" alt="Un burger dans une boîte en forme de bouche ouverte" loading="lazy" decoding="async">
-              <span class="work-tag">Conçu par Wajiha</span>
-              <span class="mark" aria-hidden="true"></span>
-            </div>
-            <div class="work-body">
-              <span class="work-type">Snack</span>
-              <h3>3ADDA <bdi lang="ar">عضة</bdi></h3>
-              <p>Plats, boissons et panier, en livraison ou à emporter. Site en trois langues.</p>
-              <span class="work-see">Voir le site <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-          <a class="work-card work-cafe" href="../amtila/cafe/">
-            <div class="work-photo">
-              <img src="../assets/img/work-cafe-800.webp" srcset="../assets/img/work-cafe-400.webp 400w, ../assets/img/work-cafe-800.webp 800w" sizes="(min-width: 700px) 46vw, 92vw" width="800" height="600" alt="L’intérieur du café" loading="lazy" decoding="async">
-              <span class="work-tag">Conçu par Wajiha</span>
-              <span class="mark" aria-hidden="true"></span>
-            </div>
-            <div class="work-body">
-              <span class="work-type">Café</span>
-              <h3 lang="ar">مقهى النخلة</h3>
-              <p>Menu, horaires et réservation.</p>
-              <span class="work-see">Voir le site <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-          <a class="work-card work-coop" href="../amtila/coop/">
-            <div class="work-photo">
-              <img src="../assets/img/work-coop-675.webp" srcset="../assets/img/work-coop-400.webp 400w, ../assets/img/work-coop-675.webp 675w" sizes="(min-width: 700px) 46vw, 92vw" width="675" height="506" alt="Une femme travaille l’argan" loading="lazy" decoding="async">
-              <span class="work-tag">Conçu par Wajiha</span>
-              <span class="mark" aria-hidden="true"></span>
-            </div>
-            <div class="work-body">
-              <span class="work-type">Coopérative</span>
-              <h3 lang="ar">تعاونية تيفاوين</h3>
-              <p>Miel, amlou et huiles, livrés partout au Maroc.</p>
-              <span class="work-see">Voir le site <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-          <a class="work-card work-salon" href="../amtila/salon/">
-            <div class="work-photo">
-              <img src="../assets/img/bervani/03-korsi-s.webp" width="800" height="533" alt="Fauteuil de barbier classique en cuir brun" loading="lazy" decoding="async">
-              <span class="work-tag">Conçu par Wajiha</span>
-              <span class="mark" aria-hidden="true"></span>
-            </div>
-            <div class="work-body">
-              <span class="work-type">Barbier</span>
-              <h3 lang="fr">BERVANI</h3>
-              <p>Services, prix et rendez-vous sur WhatsApp.</p>
-              <span class="work-see">Voir le site <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-          <a class="work-card work-zyan" href="../amtila/zyan/">
-            <div class="work-photo">
-              <img src="../assets/img/work-zyan-800.jpg" srcset="../assets/img/work-zyan-400.jpg 400w, ../assets/img/work-zyan-800.jpg 800w" sizes="(min-width: 700px) 46vw, 92vw" width="800" height="600" alt="Homme en manteau de laine et casquette plate" loading="lazy" decoding="async">
-              <span class="work-tag">Conçu par Wajiha</span>
-              <span class="mark" aria-hidden="true"></span>
-            </div>
-            <div class="work-body">
-              <span class="work-type">Boutique de vêtements</span>
-              <h3 lang="en">ZYAN STYLE</h3>
-              <p>Catalogue, panier et paiement à la livraison. Site en anglais.</p>
-              <span class="work-see">Voir le site <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- كيفاش كنخدمو -->
-    <section class="how on-dark">
-      <div class="wrap">
-        <h2 class="display">Notre méthode</h2>
-        <ol class="steps">
-          <li>
-            <span class="step-number display" aria-hidden="true">01</span>
-            <h3>Nous venons vous voir</h3>
-            <p>Nous parlons de votre commerce, en face à face.</p>
-          </li>
-          <li>
-            <span class="step-number display" aria-hidden="true">02</span>
-            <h3>Exemple gratuit</h3>
-            <p>Nous créons un aperçu de votre site, sans rien payer.</p>
-          </li>
-          <li>
-            <span class="step-number display" aria-hidden="true">03</span>
-            <h3>Vous validez, vous payez</h3>
-            <p>Quand l’exemple vous plaît, nous terminons le travail.</p>
-          </li>
-          <li>
-            <span class="step-number display" aria-hidden="true">04</span>
-            <h3>En ligne en 7 jours</h3>
-            <p>Votre site fonctionne, domaine et comptes à votre nom.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- الأثمنة: الأرقام كيجيو من assets/js/config.js -->
-    <section id="prices" class="prices">
-      <div class="wrap">
-        <h2 class="display">Tarifs</h2>
-        <p class="prices-sub">Un prix clair, payé une seule fois, et vous voyez l’exemple avant de payer.</p>
-        <div class="price-grid">
-          <article class="price-card">
-            <h3>Site web</h3>
-            <p class="price"><strong class="display" data-price="site">900</strong> <span>DH · paiement unique</span></p>
-            <p class="price-ask" hidden>Le prix dépend de votre commerce, écrivez-nous</p>
-            <p>Un site d’une page : photos, menu ou produits, horaires, plan, bouton WhatsApp.</p>
-            <a class="btn btn-outline" href="#contact">Je choisis<span class="sr-only">: Site web</span></a>
-          </article>
-          <article class="price-card price-card-pick on-dark">
-            <span class="mark" aria-hidden="true"></span>
-            <p class="price-pick">Notre conseil</p>
-            <h3>Site + Google Maps</h3>
-            <p class="price"><strong class="display" data-price="siteMaps">1200</strong> <span>DH · paiement unique</span></p>
-            <p class="price-ask" hidden>Le prix dépend de votre commerce, écrivez-nous</p>
-            <p>Tout le pack « Site web » + votre fiche Google Maps complétée et organisée.</p>
-            <a class="btn btn-accent" href="#contact">Je choisis<span class="sr-only">: Site + Google Maps</span></a>
-          </article>
-          <article class="price-card">
-            <h3>Pack complet</h3>
-            <p class="price"><strong class="display" data-price="full">1500</strong> <span>DH · paiement unique</span></p>
-            <p class="price-ask" hidden>Le prix dépend de votre commerce, écrivez-nous</p>
-            <p>Tout le pack « Site + Google Maps » + vos premières publications à l’image du commerce.</p>
-            <p class="price-gift"><span class="mark" aria-hidden="true"></span><span><strong>Un mois de suivi offert</strong> Un seul mois : 4 publications + une mise à jour du site si besoin.</span></p>
-            <a class="btn btn-outline" href="#contact">Je choisis<span class="sr-only">: Pack complet</span></a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- الدعوة للتواصل -->
-    <section id="contact" class="contact">
-      <div class="wrap">
-        <div class="contact-text">
-          <p>Nom de domaine, comptes, mots de passe : tout est à votre nom. Votre commerce, votre vitrine.</p>
-          <h2 class="display">Prêt à être vu ?</h2>
-        </div>
-        <a class="btn btn-cream" href="https://wa.me/212614976244?text=Bonjour%2C%20je%20viens%20de%20votre%20site%20et%20je%20voudrais%20voir%20un%20exemple%20pour%20mon%20commerce" target="_blank" rel="noopener"><span>Écrivez-nous sur WhatsApp<span class="sep"> · </span><bdi class="phone" dir="ltr" data-phone>+212 6 14 97 62 44</bdi></span></a>
-      </div>
-    </section>
-
+    <section class="cta"><div class="wrap">
+      <div><h2 class="display">Prêt à être vu&nbsp;?</h2><p>Écrivez-nous, et nous créons un exemple gratuit avant tout paiement.</p></div>
+      <a class="btn btn-cream" href="https://wa.me/212614976244?text=Bonjour%2C%20je%20viens%20de%20votre%20site%20et%20je%20voudrais%20voir%20un%20exemple%20pour%20mon%20commerce" target="_blank" rel="noopener">Écrivez-nous sur WhatsApp</a>
+    </div></section>
   </main>
-
-  <footer class="site-footer on-dark">
-    <div class="wrap">
-      <img src="../assets/logo/wajiha-horizontal-cream.svg" alt="" width="165" height="34" loading="lazy">
-      <p>Wajiha · Studio digital · Kénitra · Instagram <bdi dir="ltr"><a data-instagram href="https://www.instagram.com/wajiha_digital/">@wajiha_digital</a></bdi></p>
-    </div>
-  </footer>
-
-  <a class="wa-float" href="https://wa.me/212614976244?text=Bonjour%2C%20je%20viens%20de%20votre%20site%20et%20je%20voudrais%20voir%20un%20exemple%20pour%20mon%20commerce" target="_blank" rel="noopener" aria-label="Écrivez-nous sur WhatsApp">
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-  </a>
+  <footer class="site-footer on-dark"><div class="wrap">
+    <img src="../assets/logo/wajiha-horizontal-cream.svg" alt="" width="165" height="34">
+    <p>Wajiha, studio digital à Kénitra. <a href="tel:+212614976244"><bdi dir="ltr">+212 6 14 97 62 44</bdi></a>, <a href="https://www.instagram.com/wajiha_digital/">Instagram</a></p>
+  </div></footer>
+  <a class="wa-float" href="https://wa.me/212614976244?text=Bonjour%2C%20je%20viens%20de%20votre%20site%20et%20je%20voudrais%20voir%20un%20exemple%20pour%20mon%20commerce" target="_blank" rel="noopener" aria-label="Écrivez-nous sur WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
 </body>
 </html>
