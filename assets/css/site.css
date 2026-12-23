@@ -273,3 +273,49 @@ tr > :nth-child(3) { background: var(--brand-tint); }
   .names b { font-size: 18px; }
   .names button { gap: 12px; }
 }
+
+/* ---------- المتاجر (matjar.html) ---------- */
+.shop-hero { overflow: hidden; }
+.shop-hero .wrap { display: grid; gap: 40px; padding-block: 24px 0; }
+.shop-hero h1 { font-size: clamp(31px, 4.2vw, 54px); line-height: 1.5; margin-bottom: 18px; }
+.shop-price { margin-block: 26px 22px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 16px; color: var(--cream-dim); }
+.shop-price strong { font-family: var(--font-display); font-size: 38px; line-height: 1.5; color: var(--cream); white-space: nowrap; }
+.shop-hero .phone { isolation: isolate; grid-area: auto; }
+.shop-hero .phone::before { content: ""; position: absolute; z-index: -1; inset-block: 70px 0; inset-inline: -34px; background: var(--brand); transform: skewX(var(--skew)); }
+.shop-hero .phone::after { content: ""; position: absolute; z-index: -1; inset: 0; border-radius: inherit; background: #06201F; }
+.shop-order { display: grid; gap: 40px; }
+.flow { margin-top: 18px; counter-reset: f; }
+.flow li { counter-increment: f; display: grid; grid-template-columns: 40px 1fr; padding-block: 16px; border-top: 1px solid var(--line); max-width: 56ch; }
+.flow li::before { content: counter(f); font-family: var(--font-display); font-weight: 700; font-size: 22px; line-height: 1.4; color: var(--accent); }
+.shop-order figure { margin: 0; padding: 24px clamp(16px, 4vw, 36px) 36px; border-radius: var(--radius-lg); background: var(--brand-tint); }
+.shop-order figcaption { font-weight: 600; color: var(--brand); margin-bottom: 14px; }
+.bubble { max-width: 400px; padding: 18px 20px; border-radius: 18px; border-start-start-radius: 4px; background: var(--paper); font-size: 16px; line-height: 1.75; box-shadow: 0 10px 24px rgb(10 53 51 / .12); }
+.bubble p + p { margin-top: 12px; }
+.shop-rows { margin-top: 24px; }
+.without { margin-top: 36px; }
+.without h3 { font-size: 20px; line-height: 1.7; }
+.without ul { display: flex; flex-wrap: wrap; gap: 4px 34px; margin-top: 6px; }
+.without li { color: var(--muted); }
+.without li::before { content: "–"; margin-inline-end: 8px; }
+.without .note { margin-top: 4px; }
+.card h3 { font-family: var(--font-display); font-size: 20px; line-height: 1.6; }
+.two { margin-top: 26px; padding-bottom: 0; }
+.yours { background: var(--brand-tint); }
+.yours .lead { margin-top: 12px; max-width: 60ch; }
+.yours dl { display: grid; gap: 0 60px; margin: 26px 0 0; }
+.yours dl div { padding-block: 20px; border-top: 1px solid rgb(15 76 74 / .22); }
+.yours dt { font-size: 20px; font-weight: 700; line-height: 1.7; color: var(--brand); }
+.yours dd { margin: 0; max-width: 52ch; }
+.terms { margin-top: 12px; padding-top: 22px; border-top: 1px solid rgb(15 76 74 / .22); display: grid; gap: 10px; max-width: 74ch; }
+[dir="ltr"] .shop-hero h1 { font-size: clamp(29px, 3.6vw, 46px); }
+@media (min-width: 700px) { .two .card { grid-column: auto; min-height: 440px; } .yours dl { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 900px) { .shop-order { grid-template-columns: 1.1fr 1fr; align-items: center; gap: 80px; } }
+@media (min-width: 760px) {
+  .shop-hero .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 336px); gap: 60px; align-items: center; padding-inline-end: clamp(60px, 9vw, 150px); }
+  .shop-hero .phone { width: 100%; height: 600px; align-self: end; }
+  .shop-hero .wrap > :first-child { padding-bottom: 48px; }
+}
+@media (min-width: 1080px) { .two { grid-template: 440px / 1fr 1fr; } .two .card-snack { grid-row: auto; } }
+/* أربعة روابط فالهيدر: كيتفرقو على عرض الهاتف */
+@media (max-width: 479px) { .top nav { gap: 8px; justify-content: space-between; font-size: 16px; } }
+@media (max-width: 359px) { .top nav { font-size: 15px; } [dir="ltr"] .top nav { font-size: 14px; } }

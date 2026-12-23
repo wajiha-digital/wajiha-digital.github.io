@@ -8,6 +8,11 @@
   // كنبدلو غير الرقم، والرسالة اللي فالرابط كتبقى كيف ما هي
   $$('a[href^="https://wa.me/"]').forEach(a => { const u = new URL(a.href); u.pathname = '/' + C.whatsapp; a.href = u.href; });
   $$('[data-price]').forEach(e => { e.textContent = C.prices[e.dataset.price]; });
+  // صفحة المتاجر: الثمن كيدخل فرسالة واتساب من config.js
+  $$('a[data-msg]').forEach(a => {
+    const m = C.showPrices ? a.dataset.msg : a.dataset.msg.replace(/ \([^)]*\)/, '');
+    a.href = wa(m.replace('{price}', C.prices[a.dataset.pack]));
+  });
   // showPrices: false كتخبي الأثمنة من الباقات ومن رسالة واتساب، وكتبين «الثمن حسب المحل»
   if (!C.showPrices) $$('.num').forEach(e => { e.style.display = 'none'; });
 

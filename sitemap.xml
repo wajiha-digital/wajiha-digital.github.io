@@ -65,6 +65,27 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wajiha-digital.github.io/baqat.html"/>
   </url>
   <url>
+    <loc>https://wajiha-digital.github.io/matjar.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wajiha-digital.github.io/matjar.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wajiha-digital.github.io/fr/matjar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wajiha-digital.github.io/en/matjar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wajiha-digital.github.io/matjar.html"/>
+  </url>
+  <url>
+    <loc>https://wajiha-digital.github.io/fr/matjar.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wajiha-digital.github.io/matjar.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wajiha-digital.github.io/fr/matjar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wajiha-digital.github.io/en/matjar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wajiha-digital.github.io/matjar.html"/>
+  </url>
+  <url>
+    <loc>https://wajiha-digital.github.io/en/matjar.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wajiha-digital.github.io/matjar.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wajiha-digital.github.io/fr/matjar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wajiha-digital.github.io/en/matjar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wajiha-digital.github.io/matjar.html"/>
+  </url>
+  <url>
     <loc>https://wajiha-digital.github.io/man-nahnu.html</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://wajiha-digital.github.io/man-nahnu.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://wajiha-digital.github.io/fr/man-nahnu.html"/>
