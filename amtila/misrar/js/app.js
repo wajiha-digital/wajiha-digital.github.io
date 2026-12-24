@@ -63,14 +63,42 @@ function saveScroll() {
 
 // ---------- الرسائل الصغيرة ----------
 
+/** الرسالة كتخرج بحركة قصيرة. inert: ما بقاش يتضغط عليها وهي خارجة. */
 function hideToast() {
   clearTimeout(toastTimer);
-  toast.innerHTML = '';
+  const message = toast.firstElementChild;
+  if (!message || message.inert) return;
+  message.inert = true;
+  // بلا حركة («تقليل الحركة») اللائحة خاوية، والرسالة كتمشي فالحين.
+  Promise.allSettled(message.getAnimations().map((animation) => animation.finished)).then(() => message.remove());
+}
+
+/** الرسالة ما كتغطيش زر «أضف إلى السلة»: إلا كان فبلاصتها، كتمشي للجهة الأخرى. */
+function placeToast() {
+  const message = toast.firstElementChild;
+  const add = main.querySelector('[data-action="add"]');
+  if (!message || message.inert || !add) return;
+  const GAP = 16;
+  const header = document.querySelector('.site-header').getBoundingClientRect().bottom;
+  const button = add.getBoundingClientRect();
+  const height = message.offsetHeight + 2 * GAP;
+  if (toast.classList.contains('top')) {
+    const start = parseFloat(toast.style.getPropertyValue('--toast-top')) - GAP;
+    if (button.top < start + height && button.bottom > start) toast.classList.remove('top');
+  } else {
+    const bottom = window.innerHeight - parseFloat(getComputedStyle(toast).bottom) + GAP;
+    if (button.top < bottom && button.bottom > bottom - height) {
+      toast.style.setProperty('--toast-top', `${Math.max(header, 0) + GAP}px`);
+      toast.classList.add('top');
+    }
+  }
 }
 
 function showToast(text, action = '', time = TOAST_MS) {
-  hideToast();
+  clearTimeout(toastTimer);
+  toast.classList.remove('top');
   toast.innerHTML = `<p><span>${rich(text)}</span> ${action}</p>`;
+  placeToast();
   const later = () => {
     // ما نحيدوش الزر لشي واحد واقف عليه.
     if (toast.contains(document.activeElement)) toastTimer = setTimeout(later, time);
@@ -100,10 +128,18 @@ function addProduct() {
 
 // ---------- السلة ----------
 
-function updateCartLink() {
+/** moved: الرقم كيتبدل بحركة صغيرة. ملي كتتحل الصفحة، كيبان بلا حركة. */
+function updateCartLink(moved = false) {
   const count = store.cartCount();
   const badge = document.getElementById('cart-count');
-  badge.textContent = count;
+  const before = Number(badge.dataset.count);
+  badge.innerHTML = `<span>${count}</span>`;
+  badge.classList.remove('moved', 'less');
+  if (moved && count !== before) {
+    void badge.offsetWidth;   // باش الحركة تعاود من الأول ملي يضغط الزائر بالزربة
+    badge.classList.add('moved');
+    badge.classList.toggle('less', count < before);
+  }
   badge.dataset.count = count;
   document.getElementById('cart-link').setAttribute('aria-label', t.cartLabel(count));
 }
@@ -120,7 +156,7 @@ function redrawCart() {
 }
 
 function onCartChange() {
-  updateCartLink();
+  updateCartLink(true);
   if (view.name === 'cart') redrawCart();
   if (view.name === 'order') {
     // السلة تقدر تتبدل من صفحة أخرى: كنبدلو غير الملخص، باش ما يضيعش اللي كتب الزائر.
@@ -196,6 +232,7 @@ function onClick(event) {
 
 function setUpEvents() {
   document.addEventListener('click', onClick);
+  document.addEventListener('touchstart', () => {}, { passive: true });   // بلا هادي، iPhone ما كيبينش الضغطة على الأزرار
   main.addEventListener('change', ({ target }) => {
     if (target.name !== 'size') return;
     view.size = target.value;
@@ -212,6 +249,7 @@ function setUpEvents() {
   window.addEventListener('scroll', () => {
     clearTimeout(scrollTimer);
     scrollTimer = setTimeout(saveScroll, 150);
+    placeToast();
   }, { passive: true });
   window.addEventListener('popstate', () => clearTimeout(scrollTimer));
   window.addEventListener('hashchange', () => showRoute());

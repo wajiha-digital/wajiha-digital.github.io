@@ -33,8 +33,7 @@ button { cursor: pointer; }
 .price, output, dd { font-variant-numeric: tabular-nums; }
 .note, .hint { color: var(--quiet); font-size: 1rem; }
 
-.button { display: inline-flex; align-items: center; justify-content: center; min-height: 3.25rem; padding: .5rem 1.75rem; border: 0; background: var(--ink); color: var(--raised); font-weight: 500; text-align: center; text-decoration: none; transition: background-color .2s; }
-.button:active { transform: translateY(1px); }
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 3.25rem; padding: .5rem 1.75rem; border: 0; background: var(--ink); color: var(--raised); font-weight: 500; text-align: center; text-decoration: none; }
 .text-button { display: inline-flex; align-items: center; justify-content: center; min-height: 2.75rem; padding: .25rem .5rem; border: 0; background: none; text-decoration: underline; text-underline-offset: .4em; text-decoration-thickness: 1px; }
 @media (hover: hover) {
   .button:hover { background: #4A3666; }
@@ -273,3 +272,27 @@ form { display: grid; gap: 1rem; }
 .toast p { display: flex; flex-wrap: wrap; align-items: center; column-gap: 1rem; padding: .5rem 1.25rem; background: var(--ink); color: var(--ground); box-shadow: 0 10px 30px -8px rgb(47 33 66 / .5); pointer-events: auto; }
 .toast a, .toast button { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0; border: 0; background: none; font-weight: 500; color: var(--light); text-decoration: underline; text-underline-offset: .4em; }
 .toast :focus-visible { outline-color: currentColor; }
+/* الفوق: ملي زر «أضف إلى السلة» كيكون لتحت. app.js كيحسب --toast-top */
+.toast.top { inset-block: var(--toast-top) auto; }
+
+/* الحركات الصغيرة: كلها أقل من 300ms، وما كتخدمش مع «تقليل الحركة» */
+@media (prefers-reduced-motion: no-preference) {
+  .button, .text-button, .stepper button, .toast a, .toast button { transition: transform .16s ease-out, background-color .2s; }
+  .button:hover { transition-duration: .16s, .1s; }
+  .button:active { transform: scale(.98); transition-duration: .08s, .1s; }
+  .text-button:active, .stepper button:active, .toast a:active, .toast button:active { transform: scale(.94); transition-duration: .08s; }
+
+  .cart-count.moved { animation: count-pop .26s ease-out; }
+  .cart-count.moved span { animation: count-in .26s cubic-bezier(.2, .8, .3, 1); }
+  .cart-count.less span { animation-name: count-in-less; }
+  @keyframes count-pop { 40% { transform: scale(1.1); } }
+  @keyframes count-in { from { opacity: 0; transform: translateY(.7em); } }
+  @keyframes count-in-less { from { opacity: 0; transform: translateY(-.7em); } }
+
+  .toast p { animation: toast-in .24s cubic-bezier(.2, .8, .3, 1); }
+  .toast.top p { animation-name: toast-in-top; }
+  .toast p[inert] { animation: toast-out .16s ease-in forwards; }
+  @keyframes toast-in { from { opacity: 0; transform: translateY(.9rem) scale(.98); } }
+  @keyframes toast-in-top { from { opacity: 0; transform: translateY(-.9rem) scale(.98); } }
+  @keyframes toast-out { to { opacity: 0; transform: scale(.98); } }
+}
