@@ -137,6 +137,15 @@ h1, h2, h3 { text-wrap: balance; }
 .card-snack > img { object-fit: contain; object-position: 50% 0; height: 78%; }
 .card-coop > img { object-position: 50% 22%; }
 .card-zyan > img { object-position: 50% 0; }
+/* ستة بطاقات فأعمالنا: مسرار طويلة، وZYAN عريضة */
+.card-misrar { min-height: 500px; }
+.card-misrar > img { object-position: 50% 0; }
+@media (min-width: 700px) { .work:not(.two) .card-zyan { grid-column: 1 / -1; min-height: 460px; } .work:not(.two) .card-zyan .cap { width: 340px; margin-right: auto; } /* فاليسار فكل اللغات: الوجه يبقى باين */ }
+@media (min-width: 1080px) {
+  .work:not(.two) { grid-template-rows: 372px 372px 440px; }
+  .work:not(.two) .card-misrar { grid-area: 2 / 3 / 4 / 4; min-height: 0; }
+  .work:not(.two) .card-zyan { grid-area: 3 / 1 / 4 / 3; min-height: 0; }
+}
 @media (min-width: 700px) { .work { grid-template-columns: 1fr 1fr; } .card-snack { grid-column: 1 / -1; min-height: 460px; } }
 @media (min-width: 1080px) {
   .work { grid-template: 372px 372px / 1.45fr 1fr 1fr; }

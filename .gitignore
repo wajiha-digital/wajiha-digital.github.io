@@ -4,3 +4,7 @@ PROMPT.md
 .claude/
 node_modules/
 print/
+
+# الصور الأصلية الكبار (PNG فالمجلد الرئيسي) والريلز: كيبقاو فالجهاز
+/*.png
+reels/
